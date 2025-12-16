@@ -1,0 +1,1750 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>NordiXOne | Banking Financial Services</title> 
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="" name="keywords" />
+  <meta content="" name="description" />
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="img/logo_Nordixone.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/logo_Nordixone.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="img/logo_Nordixone.png" />
+  <link rel="manifest" href="img/logo_Nordixone.png" />
+  <link rel="mask-icon" href="img/logo_Nordixone.png" color="#ffffff" />
+  <link rel="shortcut icon" href="img/logo_Nordixone.png" />
+  <meta name="msapplication-TileColor" content="#ffffff" />
+  <meta name="msapplication-config" content="img/logo_Nordixone.png" />
+  <meta name="theme-color" content="#ffffff" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <!-- Google Web Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="fonts/altone/altone-font.css" />
+
+  <!-- Icon Font Stylesheet -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Libraries Stylesheet -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/owlcarousel/assets/owl.theme.default.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.12/jquery.bxslider.min.css" />
+  <!-- Customized Bootstrap Stylesheet -->
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+  <!--Style Guide Css-->
+  <link href="css/style-guide.css" rel="stylesheet" />
+
+  <!--Common Css-->
+  <link href="css/common.css" rel="stylesheet" />
+
+  <link rel="stylesheet" media="all" href="css/menu-animate.css" />
+
+  <link rel="stylesheet" href="css/stack-card.css" />
+
+  <link rel="stylesheet" href="css/cursor.css" />
+
+  <!-- Main Stylesheet -->
+  <link href="css/style.css" rel="stylesheet" />
+
+  <!-- Font Awesome CDN -->
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet"/>
+</head>
+
+<body>
+  <!-- Spinner Start -->
+  <div id="spinner"
+    class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+    <div class="spinner-grow text-primary" role="status"></div>
+  </div>
+  <!-- Spinner End -->
+
+  <!-- Navbar Start -->
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    <nav id="main-navigation">
+      <div class="inner-nav">
+        <!--<a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+          <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114781/thiran-logo_dh0f5k.svg" alt="Thiran"
+            class="header-logo" />
+        </a>-->
+         <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+            <img alt="NordixOne" width="50" height="50" src="img/logo_Nordixone.png">
+        </a>
+        <div class="right-nav">
+          <div class="btn open-menu-link btn-text-switch desktop">
+            <div class="bg-layer"></div>
+            <span class="hidden-span">Menu
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114782/toggle-icon_kxpzg1.svg"
+                alt="toggle-icon" class="ms-1 toggle-icon" /></span>
+            <span class="btn-text-1">Menu
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114782/toggle-icon_kxpzg1.svg"
+                alt="toggle-icon" class="ms-1 toggle-icon" /></span>
+            <span class="btn-text-2">Close</span>
+          </div>
+          <div class="hamburger-menu open-menu-link mobile">
+            <div class="inner-hamburger">
+              <div class="line line-1"></div>
+              <div class="line line-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div id="main-navi-popup" style="display: none">
+      <div class="inner-wrap">
+        <div class="bg-layer navi-bg-layer-full-width bg-layer-navi-bg"></div>
+        <a class="page-preview page-preview-2 show-explore-bubble" data-id="2" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="">
+              
+               <h6>SERVICES</h6>
+              </div>
+            </div>
+            <div>
+              <div class="sub-links">
+                 <h6 style="cursor: pointer;" onclick="window.location.href='resource-augmentation.html'"><span>STAFF AUGMENTATION</span> 
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+                <!--
+                  <h6 style="cursor: pointer;" onclick="window.location.href='agile-management.html'"><span>AGILE MANAGEMENT</span> 
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>-->
+                  <h6 style="cursor: pointer;" onclick="window.location.href='automation-testing.html'"><span>TEST AUTOMATION</span> 
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+                  </h6>
+                
+                  <h6 style="cursor: pointer;" onclick="window.location.href='application-support.html'"><span>DEVOPS</span> 
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('img/servicesimg.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <a class="page-preview page-preview-3 show-explore-bubble" data-id="3" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <!-- <div class="max-width">
+              <div class="max-width-inner-padding">
+                *** this line is commented out <h6 class="mb-0">SUCCESS</h6> ***
+                *** this line is commented out <h6 class="mb-0">STORIES</h6> ***
+                <h6 class="mb-0">PRODUCTS</h6>
+              </div>
+            </div> -->
+            <div class="max-width">
+              <div class="">
+
+                <h6>DOMAINS</h6>
+              </div>
+            </div>
+            <div>
+              <div class="sub-links">
+                <h6 style="cursor: pointer;" onclick="window.location.href='telecom.html'">
+                    <span>TELECOM</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6><!--
+                  <h6 style="cursor: pointer;" onclick="window.location.href='anti-money-laundrying.html'">
+                    <span>ANTI MONEY LAUNDERING</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='payments.html'">
+                    <span>PAYMENTS</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">-->
+                  </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='bfsi.html'">
+                    <span>BFSI</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='oilandgas.html'">
+                    <span>OIL & GAS</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6>
+                  <!--<h6 style="cursor: pointer;" onclick="window.location.href='islamic-banki.html'">
+                    <span>ISLAMIC BANKING</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6><!--
+                  <h6 style="cursor: pointer;" onclick="window.location.href='product-eam.html'">
+                    <span>ASSET MANAGEMENT</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6> -->
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width pt-2">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('https://plus.unsplash.com/premium_photo-1755001218706-9738406ccc55?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8ZG9tYWluJTIwaW50ZXJuZXR8ZW58MHwxfDB8fHww')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <a class="page-preview page-preview-4 show-explore-bubble" data-id="4" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="max-width-inner-padding">
+                <h6>CAREERS</h6>
+              </div>
+              <div>
+                <div class="sub-links">
+                  <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='careers.html'">
+                    <span>VIEW</span> <img
+                      src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                      alt="arrow">
+                  </h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119903/menu-careers-img_qfg1ob.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <!-- <a class="page-preview page-preview-5 show-explore-bubble" data-id="5" href="blog.html" title="BLOGS">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="max-width-inner-padding">
+                <h6>BLOGS</h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image" style="background-image: url('img/menu/menu-bg4.png')" role="img"
+                      aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a> -->
+        <a class="page-preview page-preview-6 show-explore-bubble" data-id="6" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="max-width-inner-padding">
+                <h6>ABOUT US</h6>
+              </div>
+              <div class="sub-links">
+                <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='about.html'">
+                  <span>VIEW</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6><!--
+                <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='T-EAM.html'">
+                  <span>T-EAM</span> <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png" alt="arrow">
+                </h6>
+                <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='product-app.html'">
+                  <span>Product App</span> <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png" alt="arrow">
+                </h6>-->
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('img/aboutusvertical.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Navbar End -->
+
+  <section class="main home-layout about-layout blog-layout blog-details digital-services-hero-section">
+    <div class="container-fluid p-0">
+      <div id="header-carousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item mobile-responsive active">
+            <img class="w-100 full-banner" src="img/home/home-banner.jpg" alt="Home Banner" />
+            <div class="carousel-caption">
+              <div class="container-fluid p-0">
+                <div class="row justify-content-center digital-services-hero-container">
+                  <div class="col-lg-7 pt-5 hero-text-col">
+                    <div class="owl-carousel owl-theme homebanner-slider">
+                      <div class="item tablet" style="margin-top: 90px;">
+                       
+                        <div class="display-large text-white new-reveal-text"
+                          style="margin: 0; padding: 0; font-size: 70px; text-transform: uppercase;">
+                          Banking & Financial Services
+                        </div> <br>
+                        <div class="display-large text-white new-reveal-text primary-text"
+                          style="margin: 0; padding: 0; font-size: 70px; text-transform: uppercase;">
+                          Modernizing Platforms
+                        </div>
+                        <div class="display-large text-white slideInDown" data-aos="zoom-in" data-aos-delay="300"
+                          style="text-transform: uppercase; color: white;">
+                          <div class="ms-slider primary-text">
+                            <ul class="ms-slider__words">
+                              <li class="ms-slider__word">Islamic Banks</li>
+                              <li class="ms-slider__word">Payments</li>
+                              <li class="ms-slider__word">Anti Money Laundrying.</li>                              
+                              <li class="ms-slider__word">&nbsp;</li>
+                            </ul>
+                          </div>
+                        </div><!--
+                        <a href="#open-positions"
+                          class="btn-grey-rounded getstarted-btn show-explore-bubble contactusModal" data-aos="zoom-in"
+                          data-aos-delay="600" style="margin-top: 2rem;">CONTACT US
+                        </a>-->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-md-flex justify-content-md-between px-5 mt-1 mb-4">
+                  <p class="mb-0 label-overline primary-text" d     ata-aos="zoom-in" data-aos-delay="300">
+                    <!--CUSTOMERS WHO TRUST US-->
+                  </p>
+                  <!-- <div class="scroll-down">
+                      <p
+                        class="mb-0 text-white label-overline d-flex align-items-center"
+                        data-aos="zoom-in"
+                        data-aos-delay="600"
+                      >
+                        SCROLL DOWN
+                        <span class="mouse">
+                          <span class="move"></span>
+                        </span>
+                      </p>
+                    </div> -->
+                </div>
+
+                <!---->
+                <div id="client-logos" class="owl-carousel owl-theme homeclient-slider mt-4">
+                  <!--
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo1.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo2.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>-->
+                  <!-- <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo3.png" alt="client" class="client-logo" />
+                    </div>
+                  </div> 
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo4.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo5.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo6.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo7.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo8.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo9.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo10.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo11.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                   <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo12.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo13.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo14.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo15.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo16.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo17.png" alt="client" class="client-logo" />
+                    </div>
+                  </div> 
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo18.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo19.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo20.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo21.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo22.png" alt="client" class="client-logo" />
+                    </div>
+                  </div> 
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo23.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                   <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo24.png" alt="client" class="client-logo" />
+                    </div>
+                  </div> 
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo25.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo26.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo27.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo28.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo29.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo30.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/Logo31.png" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="img/clients/taqa-logo.svg" alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                </div>-->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Carousel End -->
+
+    <!--Blog Sections-->
+
+    <section class="ourvalue-sec folder-bg-white bluecard overlay-section">
+      <div>
+        <h3 class="sec-heading-small content-size reveal-text">
+          How Banking Financial Services works in 
+          <span class="primary-text">NORDIXONE</span> ?
+        </h3>
+      </div>
+      <section class="ourvalue-sec folder-bg-navy overlay-section ds-ideas-section" style="transform: translate3d(0px, 0px, 0px); inset: 0px auto auto 0px; margin: 0px; width: 1512.8px; /*height: 669.2px;*/ padding: 120px 72px;">
+      <div>
+        <div class="mb-5">
+          <h3 class="sec-heading-small content-size reveal-text text-white second-section-title" style="opacity: 1; transform: translate(0px, 0px); visibility: inherit;">
+            WHERE IDEAS COME TO LIFE
+          </h3>
+        </div>
+        
+        <div class="container-app product-ideas" style="text-transform: uppercase; color: white;">
+          <a href="anti-money-laundrying.html">
+          <div class="card-eam" data-modal="storyModal1" id="card1" style="cursor: default;">
+            <img src="img/icons/Anti Money Laundrying.png" alt="APP PROTOTYPING &amp; STRATEGY icon">
+            <h3>Anti Money Laundrying</h3>
+          </div>
+          </a>
+          <a href="payments.html">
+          <div class="card-eam" data-modal="storyModal1" id="card2">
+            <img src="img/icons/payment-services.png" alt="MOBILE APP DEVELOPMENT icon">
+            <h3>Payments</h3>
+          </div>
+          </a>
+          <a href="islamic-banking.html">
+          <div class="card-eam" data-modal="storyModal1" id="card3">
+            <img src="img/icons/islamic-banking.png" alt="FULL STACK DEVELOPMENT icon">
+            <h3>Islamic Banks</h3>
+          </div>
+          </a>
+          <!--<div class="card-eam" data-modal="storyModal1" id="card5">
+            <img src="img/icons/quality-checking.png" alt="QUALITY ASSURANCE &amp; TESTING icon">
+            <h3>Custom Mobile App Development</h3>
+          </div>
+          <div class="card-eam" data-modal="storyModal1" id="card4">
+            <img src="img/icons/design-service.png" alt="DESIGN SERVICES icon">
+            <h3>Technology Consulting</h3>
+          </div>
+          <div class="card-eam" data-modal="storyModal1" id="card6">
+            <img src="img/icons/tech-consulting.png" alt="TECHNOLOGY CONSULTING icon">
+            <h3>UI/UX Design Services</h3>
+          </div>-->
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+      <!--<div class="row card-section justify-content-end">
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="300">
+          <div style="cursor: default" class="card card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon7.png" alt="client icon" class="card-icon" />
+              
+              </div>
+
+              <h3 class="card-heading content-size secondary-heading-font">Islamic Banking</h3>
+              <p class="card-content content-size" style="font-size: 12px;">
+                <strong>100% Regulatory Compliance</strong>
+                Achieved full compliance well ahead of the regulatory deadline, avoiding potential penalties and operational risks.
+              
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="600">
+          <div style="cursor: default" class="card card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon8.png" alt="client icon" class="card-icon" />
+              </div>
+
+              <h3 class="card-heading content-size secondary-heading-font">Payments</h3>
+              <p class="card-content content-size" style="font-size: 12px;">
+                Enhanced Performance
+                        Optimized transaction throughput, enabling the platform to handle higher volumes efficiently, even under local constraints.</strong>
+                     &nbsp;&nbsp;&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="900">
+          <div style="cursor: default" class="card card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon9.png" alt="client icon" class="card-icon" />
+              </div>
+
+              <h3 class="card-heading content-size secondary-heading-font"> Anti Money Laundrying</h3>
+              <p class="card-content content-size" style="font-size: 12px;">
+                <strong>Zero Defects in Production:-</strong> </br>
+                    Automated testing and pre-emptive validations ensured zero post-deployment issues, preserving system reliability and reducing operational costs.
+            </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="1200">
+          <div style="cursor: default" class="card card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon10.png" alt="client icon" class="card-icon" />
+              </div>
+
+              <h3 class="card-heading content-size secondary-heading-font">Integration</h3>
+              <p class="card-content content-size" style="font-size: 12px;">
+                 By integrating a local clearing hub, automating validation processes, and leveraging platform modernization capabilities, meeting regulatory deadlines ahead of schedule, increase transaction throughput, and maintain service reliability under stringent compliance conditions.                </br>
+                  </p>
+            </div>
+          </div>
+        </div>
+      </div> -->
+      </div>
+    </section>
+
+    <!--
+    <section class="ourvalue-sec folder-bg-navy overlay-section ds-ideas-section">
+      <div>
+        <div class="mb-5">
+          <h3 class="sec-heading-small content-size reveal-text text-white second-section-title">
+            WHERE IDEAS COME TO LIFE
+          </h3>
+        </div>
+        <div class="container-app product-ideas" style="text-transform: uppercase; color: white;">
+          <div class="card-eam" data-modal="storyModal1" id="card1" style="cursor: default;">
+            <img src="img/icons/app-prototype.png" alt="APP PROTOTYPING & STRATEGY icon" />
+            <h3>Generative AI Solutions</h3>
+          </div>
+          <div class="card-eam" data-modal="storyModal1" id="card2">
+            <img src="img/icons/mobile-development.png" alt="MOBILE APP DEVELOPMENT icon" />
+            <h3>AI-Enabled Product Development</h3>
+          </div>
+          <div class="card-eam" data-modal="storyModal1" id="card3">
+            <img src="img/icons/web-development.png" alt="FULL STACK DEVELOPMENT icon" />
+            <h3>Custom Web App Development</h3>
+          </div>
+          <div class="card-eam" data-modal="storyModal1" id="card5">
+            <img src="img/icons/quality-checking.png" alt="QUALITY ASSURANCE & TESTING icon" />
+            <h3>Custom Mobile App Development</h3>
+          </div>
+          <div class="card-eam" data-modal="storyModal1" id="card4">
+            <img src="img/icons/design-service.png" alt="DESIGN SERVICES icon" />
+            <h3>Technology Consulting</h3>
+          </div>
+          <div class="card-eam" data-modal="storyModal1" id="card6">
+            <img src="img/icons/tech-consulting.png" alt="TECHNOLOGY CONSULTING icon" />
+            <h3>UI/UX Design Services</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+    -->
+    <!-- <section class="ourvalue-sec folder-bg-white bluecard overlay-section">
+        <div>
+          <h3 class="sec-heading-small reveal-text big-blue-title">
+            WE ARE PASSIONATE ABOUT STARTUPS
+          </h3>
+        </div>
+        <div class="row card-section">
+          <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="300">
+            <div style="cursor: default" class="card card-with-icon card-grey">
+              <div class="card-body">
+                <div class="icon-box">
+                  <img src="img/icons/benifit-icon7.png" alt="client icon" class="card-icon" />
+                </div>
+                <p class="card-content">
+                  Being from the same family, we precisely know what & how
+                  Startups want.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="600">
+            <div style="cursor: default" class="card card-with-icon card-grey">
+              <div class="card-body">
+                <div class="icon-box">
+                  <img src="img/icons/benifit-icon8.png" alt="client icon" class="card-icon" />
+                </div>
+                <p class="card-content">
+                  We know how quickly decisions are made & how fast we need to
+                  be to meet your expectations.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="900">
+            <div style="cursor: default" class="card card-with-icon card-grey">
+              <div class="card-body">
+                <div class="icon-box">
+                  <img src="img/icons/benifit-icon9.png" alt="client icon" class="card-icon" />
+                </div>
+                <p class="card-content">
+                  We feel delighted to help you throughout your business
+                  lifecycle and empower you at every stage (Ideation –
+                  Validation – Development – Launch - Growth Hacking/Scaling
+                  up).
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="1200">
+            <div style="cursor: default" class="card card-with-icon card-grey">
+              <div class="card-body">
+                <div class="icon-box">
+                  <img src="img/icons/benifit-icon10.png" alt="client icon" class="card-icon" />
+                </div>
+                <p class="card-content">
+                  Our fastest application development program not only offers
+                  engineering services but also helps you optimize, scale and
+                  grow your app.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <section class="ourvalue-sec folder-bg-grey overlay-section">
+      <div>
+        <h3 class="sec-heading-small content-size reveal-text big-blue-title">
+          Why Choose <span class="primary-text">Nordixone</span> for Banking Financial Services ?
+        </h3>
+      </div>
+      <div class="row mt-4 product-card">
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card ds-mobile card-with-icon card-mid-blue">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/career-icon1.png" alt="client icon" class="card-icon" />
+              </div>
+              <p class="card-content" style="font-size: 12px;">
+                Quicker time-to-market -
+                Leverage digital strategies to streamline the development of innovative experiences. </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card ds-mobile card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/career-icon2.png" alt="client icon" class="card-icon" />
+              </div>
+              <p class="card-content" style="font-size: 12px;">
+                Streamlined processes - 
+                Boost cloud platform integration with improved agility and security. </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="900">
+          <div class="card ds-mobile card-with-icon card-light-blue">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/career-icon3.png" alt="client icon" class="card-icon" />
+              </div>
+              <p class="card-content" style="font-size: 12px;">
+                Data-powered strategies -
+                Leverage data intelligence to drive sales growth and accelerate business success.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card ds-mobile card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/career-icon4.png" alt="client icon" class="card-icon" />
+              </div>
+              <p class="card-content" style="font-size: 12px;">
+                Platform Modernization -
+                Stay ahead of the curve and improve your performance by upgrading your systems without disruption to business.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card ds-mobile card-with-icon card-naviblue">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/career-icon5.png" alt="client icon" class="card-icon" />
+              </div>
+              <p class="card-content" style="font-size: 12px;">
+                Assess current systems
+                We evaluate your existing infrastructure and pinpoint areas that need improvement. This ensures incremental delivery of outcomes with speed and scalability.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="900">
+          <div class="card ds-mobile card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/career-icon6.png" alt="client icon" class="card-icon" />
+              </div>
+              <p class="card-content" style="font-size: 12px;">
+                Future-Ready Data Platforms -
+                Go beyond tech upgrades with enhanced data processing, security, and compliance. </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card ds-mobile card-with-icon card-mid-blue">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon7.png" alt="client icon" class="card-icon" />
+              </div>
+              <p class="card-content" style="font-size: 12px;">
+                Adopt an incremental, agile approach
+                We start modernizing step-by-step to minimize disruption and maximize efficiency. This keeps your teams agile, ensuring you see results in weeks, not years.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card ds-mobile card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon8.png" alt="client icon" class="card-icon" />
+              </div>
+              <p class="card-content" style="font-size: 12px;">
+                Integrate a Single Source of Truth (SSOT)
+                Bring all your data into one trusted system. By integrating a SSOT, you eliminate silos and enable smarter, data-driven decisions across your business.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="900">
+          <div class="card ds-mobile card-with-icon card-light-blue">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon9.png" alt="client icon" class="card-icon" />
+              </div>
+              <p class="card-content" style="font-size: 12px;">
+                3 P’s for Platform Modernization.
+                People, Process & Platform
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!--Testimonial-->
+    <!-- <section class="blog-testimonial folder-bg-grey overlay-section">
+        <div class="container-inner">
+          <div class="testimonial-list" >
+            <div class="d-flex user-info">
+              <img src="img/user.png" alt="user" class="user-img" />
+              <div>
+                <h6 class="username">Naveen Pasham</h6>
+                <p class="sub-text">
+                  Driving Success | Sales Director - Middle East | IBM Maximo |
+                  AI | Blockchain | Product Development | Mobile Solutions
+                </p>
+              </div>
+            </div>
+            <p class="content" >
+              Professional approach, tailor-made ideas, responsibility, hard
+              work, willingness to negotiate and achieve the customer's goal,
+              which they consider their own. That's Thiran to us.
+            </p>
+            <div class="social-share">
+             <a href="https://www.linkedin.com/in/naveen-pasham-84727314/" target="_blank" class="me-2">
+                <img src="img/icons/Link IN 1.svg" alt="social" class="" />
+              </a>
+              <a href="https://x.com/naveenpasham?t=-AXdjeXbCZXOhLPieMLonw&s=08" target="_blank" class="me-2">
+                <img src="img/icons/Twitt X 2.svg" alt="social" class="" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section> -->
+  </section>
+
+  <!--Blog Section Start-->
+  <!-- <section class="blog-sec folder-bg-grey overlay-section">
+      <div class="blog-container">
+        <div class="row align-items-end blog-section">
+          <div class="col-7">
+            <h6 class="top-heading-small reveal-text">BLOGS</h6>
+            <h3 class="sec-heading-small mb-0 reveal-text">Latest</h3>
+            <h3 class="sec-heading-small mb-0 reveal-text primary-text">
+              Insights
+            </h3>
+          </div>
+          <div class="col-5 text-end">
+            <a
+              href="blog.html"
+              class="btn-secondary-blue-rounded view-more-btn show-explore-bubble"
+              >View More</a
+            >
+          </div>
+        </div>
+        <div class="row blog-list">
+          <div
+            class="col-md-4 blog-col"
+            data-aos="zoom-in"
+            data-aos-delay="300"
+          >
+            <a href="blog-inner.html">
+              <div class="card">
+                <img
+                  src="img/blog/blog-maximo-1.png"
+                  alt="blog"
+                  class="card-img img-fluid"
+                />
+                <div class="card-body">
+                  <div class="row">
+                    <div class="col-md-8">
+                      <p class="category-name d-flex align-items-center">
+                        <img src="img/icons/apps.png" class="icon" alt="icon" />
+                        <span>IBM Maximo Application</span>
+                      </p>
+                    </div>
+                    <div class="col-md-4">
+                      <p class="posted-date">
+                        <img
+                          src="img/icons/calendar.png"
+                          class="icon"
+                          alt="icon"
+                        />
+                        13 July 2024
+                      </p>
+                    </div>
+                  </div>
+                  <p class="short-content">
+                    Maximo Application Suite is a collection of applications
+                    designed and...
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div
+            class="col-md-4 blog-col"
+            data-aos="zoom-in"
+            data-aos-delay="600"
+          >
+            <a href="blog-inner2.html">
+              <div class="card">
+                <img
+                  src="img/blog/blog-Mobile-1.png"
+                  alt="blog"
+                  class="card-img img-fluid"
+                />
+                <div class="card-body">
+                  <div class="row">
+                    <div class="col-md-8">
+                      <p class="category-name d-flex align-items-center">
+                        <img src="img/icons/apps.png" class="icon" alt="icon" />
+                        <span>Mobile Application</span>
+                      </p>
+                    </div>
+                    <div class="col-md-4">
+                      <p class="posted-date">
+                        <img
+                          src="img/icons/calendar.png"
+                          class="icon"
+                          alt="icon"
+                        />
+                        28 May 2024
+                      </p>
+                    </div>
+                  </div>
+                  <p class="short-content">
+                    Mobile application for Maximo operations is the gateway to
+                    IoT and...
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section> -->
+  <!--Blog Section End-->
+
+  <!--Question Section Start-->
+  <section class="career-sec folder-bg-white overlay-section section-color-change" style="width: 100%">
+    <div class="question-section text-center" data-aos="zoom-in" data-aos-delay="0" style="text-transform: uppercase">
+      <h4 class="sec-heading reveal-text">Partner with <span class="primary-text">Nordixone</span> - Got a question?</h4>
+      <h4 class="sec-heading hvr-text sub-head"></br>
+        <span class="primary-text contactUsBSModal" data-bs-toggle="modal" data-bs-target="#contactUsBSModal"
+          style="display: flex; align-items: center; justify-content: center;">Talk to us
+          <img src="img/talk2us.png" alt="talk2us" class="ms-2 icon contactusModal" /></span>
+      </h4>
+      <a href="mailto:hello@nordixone.com" class="mailto" style="text-transform: none">hello@nordixone.com
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer Start -->
+  <!-- <div class="footer overlay-section">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-4 col-md-6 footer-col">
+            <a href="index.html"
+              ><img src="img/thiran-logo.svg" alt="Thiran"
+            /></a>
+            <div class="d-flex mt-md-5 my-4 my-md-0">
+              <a class="btn btn me-1" href="https://x.com/HelloThiran">
+                <img
+                  src="img/icons/X.svg"
+                  alt="X Icon"
+                  style="width: 24px; height: 24px"
+                />
+              </a>
+              <a
+                class="btn btn- me-1"
+                href="https://in.linkedin.com/company/thiran-technologies"
+              >
+                <img
+                  src="img/icons/LI.svg"
+                  alt="LinkedIn Icon"
+                  style="width: 24px; height: 24px"
+                />
+              </a>
+              <a
+                class="btn btn me-1"
+                href="https://www.instagram.com/thirantech?igsh=MTJmamZpMGoxbDcwdg=="
+              >
+                <img
+                  src="img/icons/Insta.svg"
+                  alt="Instagram Icon"
+                  style="width: 24px; height: 24px"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-1-5 col-md-6 footer-col">
+            <a class="btn btn-link" href="about.html">About</a>
+            <a class="btn btn-link" href="success-stories.html"
+              >Success Stories</a
+            >
+          </div>
+          <div class="col-lg-1 col-md-6 footer-col">
+            <a class="btn btn-link" href="careers.html">Careers</a>
+            <a class="btn btn-link" href="blog.html">Blogs</a>
+          </div>
+          <div class="col-lg-2 col-md-6 footer-col">
+            <a class="btn btn-link" href="see-more.html">Culture</a>
+            <span class="btn btn-link contactusModal">Contact Us</span>
+          </div>
+          <div class="col-lg-3 col-md-6 footer-col">
+            <a class="btn btn-link" href="product-eam.html">EAM</a>
+            <a class="btn btn-link" href="product-app.html">Digital Services</a>
+          </div>
+        </div>
+        <div class="col-lg-1-5 col-md-6 footer-col">
+          <a class="btn btn-link" href="about.html">About</a>
+          <a class="btn btn-link" href="success-stories.html">Success Stories</a>
+        </div>
+        <div class="col-lg-1 col-md-6 footer-col">
+          <a class="btn btn-link" href="careers.html">Careers</a>
+          <a class="btn btn-link" href="blog.html">Blogs</a>
+        </div>
+        <div class="col-lg-2 col-md-6 footer-col">
+          <a class="btn btn-link" href="see-more.html">Culture</a>
+          <span class="btn btn-link contactusModal">Contact Us</span>
+        </div>
+        <div class="col-lg-3 col-md-6 footer-col">
+          <a class="btn btn-link" href="product-eam.html">EAM</a>
+          <a class="btn btn-link" href="product-app.html">Digital Services</a>
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col-lg-4 col-md-6 footer-col">
+          <h5 class="news footer-title title-medium">
+            Join our newsletter to stay up to date on features and releases.
+          </h5>
+          <div class="position-relative mx-auto subscribe-form">
+            <input class="form-control w-100 py-3 ps-4 pe-5" type="text" placeholder="Email" />
+            <button type="button" class="btn btn-primary py-2 position-absolute end-0 mt-2 me-2">
+              Subscribe
+            </button>
+          </div>
+          <p class="news subscribe-info">
+            By subscribing you agree to provide consent to receive updates
+            from our company.
+          </p>
+        </div>
+        <div class="col-lg-8 col-md-6 footer-col location">
+          <h5 class="footer-title title-medium">Our Locations</h5>
+          <div class="row">
+            <div class="col-lg-3 col-md-6">
+              <p class="location-heading"><strong>India</strong></p>
+              <p class="location-text">
+                II, #480, Ground Floor, Khivraj Complex,<br />
+                Anna Salai, Nandanam, Chennai, TN 600035
+              </p>
+              <p class="location-text">
+                +91 86 1028 9611<br />+91 44 4857 0729
+              </p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <p class="location-heading"><strong>UAE</strong></p>
+              <p class="location-text">
+                A2-1304B, Building no. A2, Al Hamra Industrial Zone UAE
+              </p>
+
+              <p class="location-text"><br />+971 58 216 3851</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <p class="location-heading"><strong>Saudi Arabia</strong></p>
+              <p class="location-text">
+                8884, Al-Rayyad 13413 Riyadh, Al Riyad 36671 Saudi Arabia
+              </p>
+              <p class="location-text"><br />+1 313 367 7575</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <p class="location-heading"><strong>USA</strong></p>
+              <p class="location-text">
+                108 West 13th Street, Wilmington, Delaware 19801
+              </p>
+              <p class="location-text">+1 313 367 7575</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> -->
+  <div class="footer overlay-section footer-overlay-section">
+    <div class="container-fluid">
+      <!-- <div class="row">
+          <div class="col-lg-4 col-md-6 footer-col">
+            <a href="index.html"
+              ><img src="img/thiran-logo.svg" alt="Thiran"
+            /></a>
+          </div>
+          <div class="col-lg-1-5 col-md-6 footer-col">
+            <a class="btn btn-link" href="about.html">About</a>
+            <a class="btn btn-link" href="success-stories.html"
+              >Success Stories</a
+            >
+          </div>
+          <div class="col-lg-1 col-md-6 footer-col">
+            <a class="btn btn-link" href="careers.html">Careers</a>
+            <a class="btn btn-link" href="blog.html">Blogs</a>
+          </div>
+          <div class="col-lg-2 col-md-6 footer-col">
+            <a class="btn btn-link" href="see-more.html">Culture</a>
+            <span class="btn btn-link contactusModal">Contact Us</span>
+          </div>
+          <div class="col-lg-3 col-md-6 footer-col">
+            <a class="btn btn-link" href="product-eam.html">EAM</a>
+            <a class="btn btn-link" href="product-app.html">Digital Services</a>
+          </div>
+        </div>
+        <div class="row mt-4">
+          <div class="col-lg-4 col-md-6 footer-col">
+            <h5 class="news footer-title title-medium">
+              Join our newsletter to stay up to date on features and releases.
+            </h5>
+            <div class="position-relative mx-auto subscribe-form">
+              <input
+                class="form-control w-100 py-3 ps-4 pe-5"
+                type="text"
+                placeholder="Email"
+              />
+              <button
+                type="button"
+                class="btn btn-primary py-2 position-absolute end-0 mt-2 me-2"
+              >
+                Subscribe
+              </button>
+            </div>
+            <p class="news subscribe-info">
+              By subscribing you agree to provide consent to receive updates
+              from our company.
+            </p>
+          </div>
+          <div class="col-lg-8 col-md-6 footer-col location">
+            <h5 class="footer-title title-medium">Our Locations</h5>
+            <div class="row">
+              <div class="col-lg-3 col-md-6">
+                <p class="location-heading"><strong>India</strong></p>
+                <p class="location-text">
+                  II, #480, Ground Floor, Khivraj Complex,<br />
+                  Anna Salai, Nandanam, Chennai, TN 600035
+                </p>
+                <p class="location-text">
+                  +91 86 1028 9611<br />+91 44 4857 0729
+                </p>
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <p class="location-heading"><strong>UAE</strong></p>
+                <p class="location-text">
+                  A2-1304B, Building no. A2, Al Hamra Industrial Zone UAE
+                </p>
+
+                <p class="location-text"><br />+971 58 216 3851</p>
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <p class="location-heading"><strong>Saudi Arabia</strong></p>
+                <p class="location-text">
+                  8884, Al-Rayyad 13413 Riyadh, Al Riyad 36671 Saudi Arabia
+                </p>
+                <p class="location-text"><br />+1 313 367 7575</p>
+              </div>
+              <div class="col-lg-3 col-md-6">
+                <p class="location-heading"><strong>USA</strong></p>
+                <p class="location-text">
+                  108 West 13th Street, Wilmington, Delaware 19801
+                </p>
+                <p class="location-text">+1 313 367 7575</p>
+              </div>
+            </div>
+          </div>
+        </div> -->
+      <div class="row">
+        <div class="col-lg-4 col-md-6 footer-col">
+          <!--<a href="index.html"><img
+              src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114779/thiran-footer-logo_ox1hll.svg"
+              alt="Thiran" /></a>
+          -->
+           <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+            <img alt="NordixOne" width="50" height="50" src="img/logo_Nordixone.png">
+        </a>
+          <div class="mt-5">
+            <p class="footer-note secondary-heading-font">
+              We help TRANSFORM organization's operations through Enterprise
+              Applications
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-8 col-md-6 footer-col footer-col-right">
+          <div class="footer-grid d-grid gap-0" style="
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+              ">
+            <div class="footer-title-headings">
+              <div>
+                <p class="footer-title primary-heading-font-footer">COMPANY</p>
+                <ul class="footer-list">
+                  <li><a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="about.html">About</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="careers.html">Careers</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="see-more.html">Culture</a>
+                  </li>
+                  <li>
+                    <span class="btn btn-link contactusModal secondary-heading-font" style="font-size: 1rem;">Contact
+                      Us</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p class="footer-title primary-heading-font-footer">SERVICES</p>
+                <ul class="footer-list">
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="resource-augmentation.html">Staff Augmentation</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="agile-management.html">Agile Management</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="automation-testing.html">Test Automation</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="application-support.html">Application Development Support</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- <div>
+                <p class="footer-title">RESOURCES</p>
+                <ul class="footer-list">
+                  <li>Success Stories</li>
+                  <li>Blogs</li>
+                </ul>
+              </div> -->
+          </div>
+        </div>
+      </div>
+      <div class="row change">
+        <div class="col-lg-4 col-md-6 footer-col">
+          <p class="footer-title primary-heading-font-footer">FOLLOW OUR WORK</p>
+          <div class="d-flex mt-md-5 my-4 my-md-0 social-links">
+            <!-- <div class="btn btn me-1" style="cursor: auto">
+              <img src="img/icons/arrow_back.svg" alt="X Icon" style="width: 16px; height: 16px" />
+            </div> -->
+            <a class="btn btn me-1" href="https://x.com/NordiXOne_Ind">
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114866/X-icon-new_uwa1ph.svg"
+                alt="X Icon" style="width: 24px; height: 24px" />
+            </a>
+            <a class="btn btn- me-1" href="https://in.linkedin.com/company/nordixone">
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114861/linkedin-new_mxnp5v.svg"
+                alt="LinkedIn Icon" style="width: 24px; height: 24px" />
+            </a>
+            <a class="btn btn me-1" href="https://www.instagram.com/NordiXOne/">
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114861/insta-new_ldhfdp.svg"
+                alt="Instagram Icon" style="width: 24px; height: 24px" />
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-8 col-md-6 footer-col footer-col-right">
+          <p class="footer-title primary-heading-font-footer">OUR LOCATIONS</p>
+
+          <div class="footer-grid d-grid gap-0" style="
+                grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+              ">
+
+            <div class="our-location">
+              <div>
+                <p class="footer-location secondary-heading-font">
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114862/location-pin_bb4lci.svg" />
+                  INDIA
+                </p>
+                <div class="mt-2">
+                  <span class="block mb-2 secondary-heading-footer-font">Chennai Business Office</span>
+                  <span class="block mb-2 secondary-heading-footer-font">DLF IT Park, 5th Block, 2nd Floor</span>
+                  <span class="block mb-2 secondary-heading-footer-font">Manapakkam,</span>
+                  <span class="block mb-2 secondary-heading-footer-font">Chennai-600125,Tamilnadu.</span>
+                  <span class="block secondary-heading-footer-font"><i class="fa fa-phone"></i> +91 72000 59016 </span>
+                   <i class="fa fa-envelope"></i> <a href="mailto:info@nordixone.com">info@nordixone.com</a>
+                </div>
+              </div>
+               <div>
+                <p class="footer-location secondary-heading-font">
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114862/location-pin_bb4lci.svg" />
+                  INDIA
+                </p>
+                <div class="mt-2">
+                  <span class="block mb-2 secondary-heading-footer-font">Chennai Regd Office</span>
+                  <span class="block mb-2 secondary-heading-footer-font">No: 472, Anna Salai,</span>
+                  <span class="block mb-2 secondary-heading-footer-font">Nandanam,</span>
+                  <span class="block mb-2 secondary-heading-footer-font">Chennai-600035,Tamilnadu.</span>
+                  <span class="block secondary-heading-footer-font"> <i class="fa fa-phone"></i> +91 98410 07060 </span>
+                  <span class="block secondary-heading-footer-font"> <i class="fa fa-envelope"></i> <a href="mailto:info@nordixone.com">info@nordixone.com</a></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  <!-- Footer end -->
+
+
+  <!-- Back to Top -->
+  <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+  <!--Contact Modal Start-->
+  <div class="modal fade" id="contactUsBSModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content border-0">
+        <div class="modal-header border-0 d-flex justify-content-end p-0 bg-transparent">
+          <div>
+            <button type="button" class="btn btn-secondary-blue-rounded close-btn" data-bs-dismiss="modal"
+              aria-label="Close">Close
+              <img src="img/icons/cross-circle.png" alt="cross" class="ms-1 close-icon" />
+            </button>
+          </div>
+        </div>
+        <div class="modal-body p-0">
+          <div class="contact-modal-body">
+          <div class="row mx-0 p-0 align-items-stretch">
+            <div class="col-md-5">
+              <div class="contactLeftFirstDiv">
+                <h1 class="contact-main-heading">GET IN TOUCH</h1>
+                <h2 class="contact-sub-heading">
+                  LET'S <span class="create-text">CREATE</span> SOMETHING EXTRAORDINARY<br>
+                  TOGETHER
+                </h2>
+              </div>
+              <div class="contactLeftSecondDiv">
+                <div class="contact-info-section">
+                  <p class="contact-info-label">Interested in joining our team?</p>
+                  <a href="mailto:humanresources@nordixone.com" class="contact-email primary-text">
+                    humanresources@nordixone.com
+                  </a>
+
+                  <p class="contact-info-label mt-4">For other enquiries</p>
+                  <a href="mailto:hello@nordixone.com" class="contact-email primary-text">
+                    hello@nordixone.com
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-7 contact-right-section">
+              <p class="form-info">Drop us a message and we'll get back to you.
+              </p>
+              <form id="contact-form" class="cta-form contact-form" data-endpoint="contactus">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input type="text" class="form-control" id="name" placeholder="Name*" name="name" />
+                      <label class="form-label">Name <span class="required">*</span></label>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input type="text" class="form-control" id="location" placeholder="Location*" name="location" />
+                      <label class="form-label">Location <span class="required">*</span></label>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input type="text" class="form-control" id="company-name" placeholder="Company Name*"
+                        name="companyName" />
+                      <label class="form-label">Company Name <span class="required">*</span></label>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input type="text" class="form-control" id="job-title" placeholder="Job Title*" name="jobTitle" />
+                      <label class="form-label">Job Title <span class="required">*</span></label>
+                    </div>
+                  </div>
+
+                  <div class="col-md-12">
+                    <div class="form-group">
+                      <input type="email" class="form-control" id="business-email" placeholder="Business Email Address*"
+                        name="businessEmail" />
+                      <label class="form-label">Business Email Address
+                        <span class="required">*</span></label>
+                    </div>
+                  </div>
+
+                  <div class="col-md-12">
+                    <div class="form-group">
+                      <input type="tel" class="form-control" id="phone-number" placeholder="Phone Number*"
+                        name="phoneNumber" />
+                      <label class="form-label">Phone Number <span class="required">*</span></label>
+                    </div>
+                  </div>
+
+                  <div class="col-md-12">
+                    <div class="form-group">
+                      <textarea class="form-control" id="message" placeholder="Please describe your requirement"
+                        cols="3" rows="3" style="resize: none; overflow: hidden" maxlength="200"
+                        name="message"></textarea>
+                      <label class="form-label">Your Message</label>
+                    </div>
+                  </div>
+                  <div class="col-md-3 mb-4">
+                    <button type="submit" class="btn-grey-rounded contact-btn">
+                      Submit
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+            
+          </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--Contact Modal End-->
+
+  <div id="storyModal1" class="dialogs-wrapper js--hidden storyPopupModal careersPopup"
+    style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: rgba(0, 0, 0, 0.6); z-index: 1000; display: flex; justify-content: center; align-items: center;">
+
+    <div class="dialog contacts__section ds-responsive"
+      style="position: relative; background: #fff; width: 90%; max-width: 800px; border-radius: 16px; padding: 1.5rem;">
+
+      <div class="card border-0" style="min-height:auto;">
+        <div class="card-body mx-0 p-0">
+          <div style="display: flex; flex-direction: row; padding: 1rem; max-width: 960px; margin: 0 auto;">
+            <div style="flex-shrink: 0; padding-right: 1rem;">
+              <img id="modalImage" src="" alt="user-img" style="width: 80px; height: auto;" />
+            </div>
+            <div style="flex: 1;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                <h1 id="modalHeading" class="primary-heading-font card-heading" style="margin: 0; font-size: 1.25rem;">
+                  Heading</h1>
+                  <a href="javascript:void(0);" class="btn btn-secondary-blue-rounded close-btn modal-close-btn d-none d-md-flex"
+                        onclick="closeModal('storyModal1')">
+                        <span class="close-text">Close</span>
+                        <img src="img/icons/cross-circle.png" alt="cross" class="close-icon" />
+                      </a>
+                      <div class="d-md-none text-end p-2 modal-close-btn" onclick="closeModal('storyModal1')" style="cursor: pointer;">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="rgb(20, 43, 70)"
+    class="bi bi-x-circle-fill" viewBox="0 0 16 16">
+    <path
+      d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 
+      2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 
+      2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 
+      0 0 0-.708-.708L8 7.293z" />
+  </svg>
+</div>
+              </div>
+              <div style="max-width: 600px;">
+                <p id="modalLine1" class="sec-heading-font" style="margin: 0.5rem 0; line-height: 1.4;">Line 1
+                  content…</p>
+                <p id="modalLine2" class="sec-heading-font" style="margin: 0.5rem 0; line-height: 1.4;">Line 2
+                  content…</p>
+                <p id="modalLine3" class="sec-heading-font" style="margin: 0.5rem 0 1rem; line-height: 1.4;">Line
+                  3 content…</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const descriptions = {
+      card1: [
+        "Automate complex tasks with intelligent AI agents. Empower your teams with purpose-built AI assistants that boost productivity and decision-making."
+      ],
+      card2: [
+        "Engineer smart, scalable products with AI-first thinking — from personalized experiences to predictive features and intelligent workflows."
+      ],
+      card3: [
+        "Architect and develop robust web platforms that scale with your growth and delight users at every interaction."
+      ],
+      card4: [
+        "Create sleek, high-performance apps designed for speed, usability, and seamless integration across your digital ecosystem."
+      ],
+      card5: [
+        "Navigate complexity with confidence. We align your vision with scalable architecture, cloud-native strategy, and full-stack guidance."
+      ],
+      card6: [
+        "Design human-centered interfaces and intuitive experiences that transform ideas into elegant, usable, and engaging digital products."
+      ]
+    };
+
+    document.querySelectorAll('.card-eam').forEach(card => {
+      card.addEventListener('click', () => {
+        document.getElementById('modalImage').src = card.querySelector('img').src;
+        document.getElementById('modalHeading').textContent = card.querySelector('h3').textContent;
+        const [l1, l2, l3] = descriptions[card.id] || ["", "", ""];
+        document.getElementById('modalLine1').textContent = l1;
+        document.getElementById('modalLine2').textContent = l2;
+        document.getElementById('modalLine3').textContent = l3;
+        document.getElementById('storyModal1').style.transform = 'translateY(0)';
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeModal(id) {
+      document.getElementById(id).style.transform = 'translateY(100%)';
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('storyModal1').style.transform = 'translateY(100%)';
+
+    document.getElementById('storyModal1').addEventListener('click', function (e) {
+      if (e.target === this) {
+        closeModal('storyModal1');
+      }
+    });
+  </script>
+
+  <!--Explore Cursor-->
+  <div class="color-bubble-outer active-reel active" style="top: 436px; left: 588px">
+    <div class="transition-color-bubble"></div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-read-more hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Read More</div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-click hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Click</div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-explore hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Explore</div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-fullscreen hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Expand</div>
+        <div class="icon">
+          <svg width="27" height="26" viewBox="0 0 27 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M8.16667 1H4.16667C3.45942 1 2.78115 1.28095 2.28105 1.78105C1.78095 2.28115 1.5 2.95942 1.5 3.66667V7.66667M25.5 7.66667V3.66667C25.5 2.95942 25.219 2.28115 24.719 1.78105C24.2189 1.28095 23.5406 1 22.8333 1H18.8333M18.8333 25H22.8333C23.5406 25 24.2189 24.719 24.719 24.219C25.219 23.7189 25.5 23.0406 25.5 22.3333V18.3333M1.5 18.3333V22.3333C1.5 23.0406 1.78095 23.7189 2.28105 24.219C2.78115 24.719 3.45942 25 4.16667 25H8.16667"
+              stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-apply hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Apply</div>
+      </div>
+    </div>
+  </div>
+  <!-- JavaScript Libraries -->
+  <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.4.2/gsap.min.js"></script>
+  <script src="
+https://unpkg.com/splitting@1.0.6/dist/splitting.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.3.3/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="lib/easing/easing.min.js"></script>
+  <script src="lib/waypoints/waypoints.min.js"></script>
+  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+  <script src="lib/parallax/parallax.min.js"></script>
+  <!--Menu Animation-->
+  <script src="js/menu-animate.js"></script>
+  <!--Stacking Card-->
+  <script src="js/stack-cards-updated.js"></script>
+  <!--Scroll Animation-->
+  <script src="js/splitting.js" defer></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/form.js"></script>
+  <!-- Main Js -->
+  <script src="js/main.js"></script>
+  <script>
+    $(document).ready(function () {
+      // Function to open the modal
+      $("[data-modal]").on("click", function () {
+        var modalId = $(this).data("modal");
+        $(
+          "#" +
+          modalId +
+          ", #" +
+          modalId +
+          " .dialogs-overlay, #" +
+          modalId +
+          " .contacts__section"
+        )
+          .removeClass("js--hidden")
+          .addClass("js--active");
+      });
+
+      // Function to close the modal when the close button is clicked
+      $(".close-btn").on("click", function () {
+        $(this)
+          .closest(".storyPopupModal")
+          .removeClass("js--active")
+          .addClass("js--hidden");
+      });
+
+      // Function to close the modal when the overlay is clicked
+      $(".dialogs-overlay").on("click", function () {
+        $(this)
+          .closest(".storyPopupModal")
+          .removeClass("js--active")
+          .addClass("js--hidden");
+      });
+    });
+  </script>
+  <!-- <script>
+      window.$zoho = window.$zoho || {};
+      $zoho.salesiq = $zoho.salesiq || {
+        ready: function () {
+          $zoho.salesiq.visitor.question("Hi");
+        },
+      };
+    </script>
+    <script
+      id="zsiqscript"
+      src="https://salesiq.zohopublic.in/widget?wc=siq17c746d32bb63794d63318a97f08ec7af40ef447b6e34a5a8a3c5d7f5c9d2104"
+      defer
+    ></script> -->
+  <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script>
+    // Initialize Lenis
+    const lenis = new Lenis();
+
+    // Use requestAnimationFrame to continuously update the scroll
+    function raf(time) {
+      lenis.raf(time);
+      requestAnimationFrame(raf);
+    }
+
+    requestAnimationFrame(raf);
+  </script>
+</body>
+
+</html>

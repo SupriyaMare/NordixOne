@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Nordixone Technology | Careers</title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="" name="keywords" />
+  <meta content="" name="description" />
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicon_package/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon_package/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon_package/favicon-16x16.png" />
+  <link rel="manifest" href="img/favicon_package/site.webmanifest" />
+  <link rel="mask-icon" href="img/favicon_package/safari-pinned-tab.svg" color="#ffffff" />
+  <link rel="shortcut icon" href="img/logo_Nordixone.png" />
+  <meta name="msapplication-TileColor" content="#ffffff" />
+  <meta name="msapplication-config" content="/img/favicon_package/browserconfig.xml" />
+  <meta name="theme-color" content="#ffffff" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <!-- Google Web Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="fonts/altone/altone-font.css" />
+
+  <!-- Icon Font Stylesheet -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Libraries Stylesheet -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/owlcarousel/assets/owl.theme.default.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.12/jquery.bxslider.min.css" />
+  <!-- Customized Bootstrap Stylesheet -->
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+  <!--Style Guide Css-->
+  <link href="css/style-guide.css" rel="stylesheet" />
+
+  <!--Common Css-->
+  <link href="css/common.css" rel="stylesheet" />
+
+  <link rel="stylesheet" media="all" href="css/menu-animate.css" />
+
+  <link rel="stylesheet" href="css/stack-card.css" />
+
+  <link rel="stylesheet" href="css/cursor.css" />
+
+  <!-- Main Stylesheet -->
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Spinner Start -->
+  <div id="spinner"
+    class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+    <div class="spinner-grow text-primary" role="status"></div>
+  </div>
+  <!-- Spinner End -->
+
+  <!-- Navbar Start -->
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    <nav id="main-navigation">
+      <div class="inner-nav">
+       <!--commented logo
+        <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+          <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114781/thiran-logo_dh0f5k.svg" alt="Thiran"
+            class="header-logo" />
+        </a>
+      -->
+        <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+            <img alt="NordixOne" width="50" height="50" src="img/logo_Nordixone.png">
+        </a>
+
+        <div class="right-nav">
+          <div class="btn open-menu-link btn-text-switch desktop">
+            <div class="bg-layer"></div>
+            <span class="hidden-span">Menu
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114782/toggle-icon_kxpzg1.svg"
+                alt="toggle-icon" class="ms-1 toggle-icon" /></span>
+            <span class="btn-text-1">Menu
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114782/toggle-icon_kxpzg1.svg"
+                alt="toggle-icon" class="ms-1 toggle-icon" /></span>
+            <span class="btn-text-2">Close</span>
+          </div>
+          <div class="hamburger-menu open-menu-link mobile">
+            <div class="inner-hamburger">
+              <div class="line line-1"></div>
+              <div class="line line-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div id="main-navi-popup" style="display: none">
+      <div class="inner-wrap">
+        <div class="bg-layer navi-bg-layer-full-width bg-layer-navi-bg"></div>
+        <a class="page-preview page-preview-2 show-explore-bubble" data-id="2" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="">
+                <h6>SERVICES</h6>
+              </div>
+            </div>
+            <div>
+              <div class="sub-links">
+                <h6 style="cursor: pointer;" onclick="window.location.href='resource-augmentation.html'"><span>STAFF AUGMENTATION</span> 
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='agile-management.html'"><span>AGILE MANAGEMENT</span> 
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='Automation-testing.html'"><span>TEST AUTOMATION</span> 
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+                  </h6>
+                  
+                  </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='application-support.html'"><span>APPLICATION DEVELOPMENT SUPPORT</span> 
+                  <img src="https://images.pexels.com/photos/5428672/pexels-photo-5428672.jpeg"
+                    alt="arrow">
+                </h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('img/servicesimg.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <a class="page-preview page-preview-3 show-explore-bubble" data-id="3" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <!-- <div class="max-width">
+              <div class="max-width-inner-padding">
+                *** this line is commented out <h6 class="mb-0">SUCCESS</h6> ***
+                *** this line is commented out <h6 class="mb-0">STORIES</h6> ***
+                <h6 class="mb-0">PRODUCTS</h6>
+              </div>
+            </div> -->
+            <div class="max-width">
+              <div class="">
+                <h6>DOMAINS</h6>
+              </div>
+            </div>
+            <div>
+              <div class="sub-links">
+                 <h6 style="cursor: pointer;" onclick="window.location.href='telecom.html'">
+                    <span>TELECOM</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='anti-money-laundrying.html'">
+                    <span>ANTI MONEY LAUNDERING</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='payments.html'">
+                    <span>PAYMENTS</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='bfsi.html'">
+                    <span>BFSI</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6>
+                  <h6 style="cursor: pointer;" onclick="window.location.href='islamic-banking.html'">
+                    <span>ISLAMIC BANKING</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                  </h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width pt-2">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('https://plus.unsplash.com/premium_photo-1755001218706-9738406ccc55?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8ZG9tYWluJTIwaW50ZXJuZXR8ZW58MHwxfDB8fHww')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <a class="page-preview page-preview-4 show-explore-bubble" data-id="4" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="max-width-inner-padding">
+                <h6>CAREERS</h6>
+              </div>
+              <div>
+                <div class="sub-links">
+                  <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='careers.html'">
+                    <span>VIEW</span> <img
+                      src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                      alt="arrow">
+                  </h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('https://wallpaperaccess.com/full/3193266.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <!-- <a class="page-preview page-preview-5 show-explore-bubble" data-id="5" href="blog.html" title="BLOGS">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="max-width-inner-padding">
+                <h6>BLOGS</h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image" style="background-image: url('img/menu/menu-bg4.png')" role="img"
+                      aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a> -->
+        <a class="page-preview page-preview-6 show-explore-bubble" data-id="6" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="max-width-inner-padding">
+                <h6>ABOUT US</h6>
+              </div>
+              <div class="sub-links">
+                <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='about.html'">
+                  <span>VIEW</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('img/aboutusvertical.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Navbar End -->
+
+  <section class="main home-layout about-layout careers-layout see-more-layout">
+    <div class="container-fluid p-0">
+      <div id="header-carousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img class="w-100 short-banner" src="img/banners/careers-seemore-banner.png" alt="About Banner" />
+            <div class="carousel-caption">
+              <div class="container-fluid">
+                <div class="row justify-content-center">
+                  <div class="col-lg-12" style="padding-top: 10rem;">
+                    <div class="owl-carousel owl-theme homebanner-slider">
+                      <div class="item">
+                        <h1 class="display-large lh-1 text-white mb-3 reveal-text" style="letter-spacing: 1.5px">
+                          <span>GUIDING AND GUARDIANS <br />OF OUR PEOPLE</span>
+                        </h1>
+                        <p class="banner-infotext mb-4" data-aos="zoom-in" data-aos-delay="300">
+                          An assembly of creative minds and daring dream
+                          architects,<br />united to reimagine the
+                          craftsmanship of software engineering.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Carousel End -->
+    <!--Benfits Section Start-->
+    <!-- <section class="ourvalue-sec folder-bg-white overlay-section benefits-sec">
+      <div class="text-center">
+        <img src="img/icons/benifit-icon.png" alt="client icon" class="benefit-icon" data-aos="zoom-in"
+          data-aos-delay="100" />
+        <h6 class="reveal-text mb-1" style="margin-top: 1.5rem; font-family: poppins; font-size: 1.5rem; ">
+          Benefits of being a
+        </h6>
+        <h3 class="sec-heading-small reveal-text">Thiran family member</h3>
+        <p class="secondary-heading-font" style="line-height: 1.5 !important;" data-aos="zoom-in" data-aos-delay="200">
+          Join the Thiran family for personalized support, career planning,
+          holistic development, and a nurturing environment to thrive. <br>
+          Experience innovation and creativity with our dedicated programs.
+        </p>
+      </div>
+      <div class="row card-section">
+        <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card card-with-icon card-grey" style="background-color: #E5F9FF;">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon7.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading secondary-heading-font">Mentoring & Coaching</h3>
+              <p class="card-content">
+                Receive personalized guidance and support to achieve your
+                career goals and enhance your skills through one-on-one
+                coaching sessions.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card card-with-icon card-grey" style="background-color: #E5F9FF;">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon8.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading secondary-heading-font">Career Planning</h3>
+              <p class="card-content">
+                Benefit from comprehensive career planning services, helping
+                you identify strengths,set goals, and navigate your career
+                path with confidence.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="900">
+          <div class="card card-with-icon card-grey" style="background-color: #E5F9FF;">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon9.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading secondary-heading-font">Holistic Development</h3>
+              <p class="card-content">
+                Engage in programs and workshops that foster leadership,
+                communication, and emotional intelligence, ensuring
+                well-rounded personal and professional growth
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="1200">
+          <div class="card card-with-icon card-grey" style="background-color: #E5F9FF;">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon10.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading secondary-heading-font">Innovation Pause</h3>
+              <p class="card-content">
+                Participate in our Innovation Pause program, encouraging
+                creative thinking and experimentation to foster continuous
+                improvement and innovation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!--Our Value Section Start-->
+    <section class="ourvalue-sec folder-bg-white overlay-section embrace-sec">
+      <div class="text-center">
+        <h6 class="see-heading-font reveal-text mb-1">EMBRACE A</h6>
+        <h3 class="see-heading-font reveal-text"><span style="color: #13B0E4;">WELL-BEING</span> ROUTINE</h3>
+      </div>
+      <div class="row card-section">
+        <!--Card Start-->
+        <div class="col-md-7 card-col" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card card-with-icon">
+            <div class="card-body p-0">
+              <img src="img/peoples/grp2.jpg" alt="card Image" class="card-img img-fluid" />
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+        <!--Card Start-->
+        <div class="col-md-5 card-col" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon1.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Medical Insurance
+              </h3>
+              <p class="card-content">
+                Nordixone offers comprehensive medical insurance to ensure you
+                and your family have access to the best healthcare services
+                when needed. Your health and well-being are our priority.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+      </div>
+      <div class="row">
+        <!--Card Start-->
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card card-with-icon card-light-blue">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon2.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Accidental
+                Insurance</h3>
+              <p class="card-content">
+                We provide accidental insurance coverage to protect you in
+                case of unforeseen accidents. Your safety and security matter
+                to us, both inside and outside of work.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+        <!--Card Start-->
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon3.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Health & Wellness
+              </h3>
+              <p class="card-content">
+                Our health and wellness programs promote a balanced lifestyle,
+                with resources and support for physical and mental well-being.
+                Stay healthy and thrive with Nordixone.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+        <!--Card Start-->
+        <div class="col-md-4 card-col" data-aos="zoom-in" data-aos-delay="900">
+          <div class="card card-with-icon card-naviblue">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon4.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Support Program
+              </h3>
+              <p class="card-content">
+                NordixOne's support program offers assistance during challenging
+                times, ensuring you have the resources and help you need to
+                overcome obstacles and succeed.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+      </div>
+      <div class="d-md-flex custom-grid">
+        <!--Card Start-->
+        <div class="card-col first-col" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon5.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Maternity &
+                Paternity leave</h3>
+              <p class="card-content">
+                We offer generous maternity and paternity leave policies,
+                supporting new parents during this important phase of life.
+                Family is a priority at NordixOne.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+        <!--Card Start-->
+        <div class="card-col last-col" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card card-with-icon card-grey">
+            <div class="card-body">
+              <div class="icon-box">
+                <img src="img/icons/benifit-icon6.png" alt="client icon" class="card-icon" />
+              </div>
+              <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Sabbatical Leave
+              </h3>
+              <p class="card-content">
+                Our sabbatical leave policy allows you to take extended time
+                off to pursue personal interests, recharge, and return to work
+                with renewed energy and focus.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+        <!--Card Start-->
+        <div class="card-col mid-col" data-aos="zoom-in" data-aos-delay="900">
+          <div class="card card-with-icon card-grey">
+            <div class="card-body p-0">
+              <img src="img/peoples/grp1&#32;(1).png" alt="card Image" class="card-img img-fluid" />
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+      </div>
+    </section>
+    <!-- Our value section end -->
+
+    <!--Benfits Section Start-->
+    <section class="ourvalue-sec folder-bg-blue overlay-section perks-sec">
+      <div class="text-center">
+        <h6 class="see-heading-font reveal-text text-white">Perks</h6>
+        <h3 class="see-heading-font reveal-text text-white">
+          <span style="color: #13B0E4;">NordixOne</span> family member
+        </h3>
+      </div>
+      <div class="row card-section justify-content-center">
+        <!--Card Start-->
+        <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card card-with-icon card-darkblue">
+            <div class="card-body text-center">
+              <div>
+                <div class="icon-box mx-auto">
+                  <img src="img/icons/perk-icon1.png" alt="icon" class="card-icon" />
+                </div>
+                <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Communication
+                  Allowance</h3>
+                <p class="card-content">
+                  Stay connected with a monthly communication allowance. This
+                  covers your phone and internet expenses, ensuring you remain
+                  reachable and productive at all times.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+        <!--Card Start-->
+        <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="400">
+          <div class="card card-with-icon card-darkblue">
+            <div class="card-body text-center">
+              <div>
+                <div class="icon-box mx-auto">
+                  <img src="img/icons/perk-icon2.png" alt="icon" class="card-icon" />
+                </div>
+                <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Leave Travel
+                  Allowance</h3>
+                <p class="card-content">
+                  Recharge and unwind with our Leave Travel Allowance. This
+                  benefit helps cover travel expenses for your vacations,
+                  allowing you to explore new places and return to work
+                  refreshed.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Card End-->
+        <!--Card Start-->
+        <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card card-with-icon card-darkblue">
+            <div class="card-body text-center">
+              <div>
+                <div class="icon-box mx-auto">
+                  <img src="img/icons/perk-icon3.png" alt="icon" class="card-icon" />
+                </div>
+                <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Meal Allowance
+                </h3>
+                <p class="card-content"">
+                    Enjoy delicious meals with our every week meal allowance.
+                    This Benefit ensures you have access to nutritious food to
+                    keep you energized throughout the day. We believe great food fuels great performance.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--Card End-->
+          <!--Card Start-->
+          <div
+            class=" col-md-3 card-col" data-aos="zoom-in" data-aos-delay="800">
+                <div class="card card-with-icon card-darkblue">
+                  <div class="card-body text-center">
+                    <div>
+                      <div class="icon-box mx-auto">
+                        <img src="img/icons/perk-icon4.png" alt="icon" class="card-icon" />
+                      </div>
+                      <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Referral
+                        Bonus</h3>
+                      <p class="card-content">
+                        Help us grow by referring talented professionals. Earn a
+                        generous referral bonus when your recommended candidates
+                        join our team and successfully complete their probation
+                        period.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!--Card End-->
+              <!--Card Start-->
+
+              <!--Card End-->
+              <!--Card Start-->
+              <div class="col-md-3 card-col" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card card-with-icon card-darkblue">
+                  <div class="card-body text-center">
+                    <div>
+                      <div class="icon-box mx-auto">
+                        <img src="img/icons/perk-icon6.png" alt="icon" class="card-icon" />
+                      </div>
+                      <h3 class="card-heading" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Lunch &
+                        Snacks</h3>
+                      <p class="card-content">
+                        Delight in complimentary lunch and snacks provided at the
+                        office. This perk keeps you well-fed and boosts your
+                        productivity by eliminating the need to worry about meals
+                        during work hours.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!--Card End-->
+              <!--Card Start-->
+
+              <!--Card End-->
+            </div>
+    </section>
+
+
+    <!--Career Section Start-->
+    <section class="career-sec folder-bg-white overlay-section section-color-change">
+      <div class="question-section text-center" data-aos="zoom-in" data-aos-delay="300">
+        <h4 class="sec-heading reveal-text secondary-heading-font"
+          style="font-size: 1.8rem !important; font-weight: 600; margin-bottom: 2rem !important; letter-spacing: normal !important; line-height: 1.25 !important;">
+          Always looking for passionate people to make our team better</h4>
+        <h4 class="sec-heading hvr-text sub-head">
+          <a href="careers.html#open-positions"><span class="primary-text see-more-apply-font">Apply Now
+              <img src="img/talk2us.png" alt="talk2us" class="ms-2 icon" style="margin-bottom: 1.5rem;" /></span></a>
+        </h4>
+        <a href="mailto:hello@nordixonetech.com" class="mailto">hello@nordixonetech.com
+        </a>
+      </div>
+    </section>
+  </section>
+
+  <!-- Footer Start -->
+  <div class="footer overlay-section footer-overlay-section">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 footer-col">
+         <!--
+          <a href="index.html"><img
+              src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114779/thiran-footer-logo_ox1hll.svg"
+              alt="Thiran" class="footer-logo" />
+            </a>
+          -->
+
+        <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+            <img alt="NordixOne" width="50" height="50" src="img/logo_Nordixone.png">
+        </a>
+          <div class="mt-4 mt-md-5">
+            <p class="footer-note secondary-heading-font">
+              We help TRANSFORM organization's operations through Enterprise
+              Applications
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-8 col-md-6 footer-col footer-col-right">
+          <div class="footer-grid d-grid gap-0" style="
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+              ">
+            <div class="footer-title-headings">
+              <div>
+                <p class="footer-title primary-heading-font-footer">COMPANY</p>
+                <ul class="footer-list">
+                  <li><a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="about.html">About</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="careers.html">Careers</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="see-more.html">Culture</a>
+                  </li>
+                  <li>
+                    <span class="btn btn-link contactusModal secondary-heading-font" style="font-size: 1rem;">Contact
+                      Us</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p class="footer-title primary-heading-font-footer">SERVICES</p>
+                <ul class="footer-list">
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="resource-augmentation.html">Staff Augmentation</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="agile-management.html">Agile Management</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="automation-testing.html">Test Automation</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="application-support.html">Application Development Support</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- <div>
+                <p class="footer-title">RESOURCES</p>
+                <ul class="footer-list">
+                  <li>Success Stories</li>
+                  <li>Blogs</li>
+                </ul>
+              </div> -->
+          </div>
+        </div>
+      </div>
+      <div class="row change">
+        <div class="col-lg-4 col-md-6 footer-col">
+          <p class="footer-title primary-heading-font-footer">FOLLOW OUR WORK</p>
+          <div class="d-flex mt-md-5 my-4 my-md-0 social-links">
+            <!-- <div class="btn btn me-1" style="cursor: auto">
+              <img src="img/icons/arrow_back.svg" alt="X Icon" style="width: 16px; height: 16px" />
+            </div> -->
+            <a class="btn btn me-1" href="https://x.com/NordiXOne_Ind">
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114866/X-icon-new_uwa1ph.svg"
+                alt="X Icon" style="width: 24px; height: 24px" />
+            </a>
+            <a class="btn btn- me-1" href="https://in.linkedin.com/company/nordixone">
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114861/linkedin-new_mxnp5v.svg"
+                alt="LinkedIn Icon" style="width: 24px; height: 24px" />
+            </a>
+            <a class="btn btn me-1" href="https://www.instagram.com/NordiXOne/">
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114861/insta-new_ldhfdp.svg"
+                alt="Instagram Icon" style="width: 24px; height: 24px" />
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-8 col-md-6 footer-col footer-col-right">
+          <p class="footer-title primary-heading-font-footer">OUR LOCATIONS</p>
+
+          <div class="footer-grid d-grid gap-0" style="
+                grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+              ">
+
+            <div class="our-location">
+              <div>
+                <p class="footer-location secondary-heading-font">
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114862/location-pin_bb4lci.svg" />
+                  INDIA
+                </p>
+                <div class="mt-2">
+                  <span class="block mb-2 secondary-heading-footer-font">Chennai Business Office</span>
+                  <span class="block mb-2 secondary-heading-footer-font">DLF IT Park, 5th Block, 2nd Floor,</span>
+                  <span class="block mb-2 secondary-heading-footer-font">Manapakkam,</span>
+                  <span class="block mb-2 secondary-heading-footer-font">Chennai-600125,Tamilnadu.</span>
+                  <span class="block secondary-heading-footer-font"><i class="fa fa-phone"></i> +91 72000 59016 </span>
+                  <i class="fa fa-envelope"></i> <a href="mailto:info@nordixone.com">info@nordixone.com</a>
+                </div>
+              </div>
+               <div>
+                <p class="footer-location secondary-heading-font">
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114862/location-pin_bb4lci.svg" />
+                  INDIA
+                </p>
+                <div class="mt-2">
+                  <span class="block mb-2 secondary-heading-footer-font">Chennai Regd Office</span>
+                  <span class="block mb-2 secondary-heading-footer-font">No: 472, Anna Salai,</span>
+                  <span class="block mb-2 secondary-heading-footer-font">Nandanam,</span>
+                  <span class="block mb-2 secondary-heading-footer-font">Chennai-600035,Tamilnadu.</span>
+                  <span class="block secondary-heading-footer-font"> <i class="fa fa-phone"></i> +91 98410 07060 </span>
+                  <span class="block secondary-heading-footer-font"> <i class="fa fa-envelope"></i> <a href="mailto:info@nordixone.com">info@nordixone.com</a></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  <!-- Footer end -->
+
+  <!-- Back to Top -->
+  <a href="see-more.html#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+  <!--Contact Modal Start-->
+  <div class="modal fade" id="contactUsBSModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content border-0">
+        <div class="modal-header border-0 d-flex justify-content-end p-0 bg-transparent">
+          <div>
+            <button type="button" class="btn btn-secondary-blue-rounded close-btn" data-bs-dismiss="modal"
+              aria-label="Close">Close
+              <img src="img/icons/cross-circle.png" alt="cross" class="ms-1 close-icon" />
+            </button>
+          </div>
+        </div>
+        <div class="modal-body p-0">
+          <div class="contact-modal-body">
+            <div class="row mx-0 p-0 align-items-stretch">
+              <div class="col-md-5">
+                <div class="contactLeftFirstDiv">
+                  <h1 class="contact-main-heading">GET IN TOUCH</h1>
+                  <h2 class="contact-sub-heading">
+                    LET'S <span class="create-text">CREATE</span> SOMETHING EXTRAORDINARY<br>
+                    TOGETHER
+                  </h2>
+                </div>
+                <div class="contactLeftSecondDiv">
+                  <div class="contact-info-section">
+                    <p class="contact-info-label">Interested in joining our team?</p>
+                    <a href="mailto:humanresources@nordixonetech.com" class="contact-email primary-text">
+                      humanresources@nordixonetech.com
+                    </a>
+
+                    <p class="contact-info-label mt-4">For other enquiries</p>
+                    <a href="mailto:hello@nordixonetech.com" class="contact-email primary-text">
+                      hello@nodixonetech.com
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-7 contact-right-section">
+                <p class="form-info">Drop us a message and we'll get back to you.
+                </p>
+                <form id="contact-form" class="cta-form contact-form" data-endpoint="contactus">
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <input type="text" class="form-control" id="name" placeholder="Name*" name="name" />
+                        <label class="form-label">Name <span class="required">*</span></label>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <input type="text" class="form-control" id="location" placeholder="Location*" name="location" />
+                        <label class="form-label">Location <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <input type="text" class="form-control" id="company-name" placeholder="Company Name*"
+                          name="companyName" />
+                        <label class="form-label">Company Name <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <input type="text" class="form-control" id="job-title" placeholder="Job Title*"
+                          name="jobTitle" />
+                        <label class="form-label">Job Title <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-12">
+                      <div class="form-group">
+                        <input type="email" class="form-control" id="business-email"
+                          placeholder="Business Email Address*" name="businessEmail" />
+                        <label class="form-label">Business Email Address
+                          <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-12">
+                      <div class="form-group">
+                        <input type="tel" class="form-control" id="phone-number" placeholder="Phone Number*"
+                          name="phoneNumber" />
+                        <label class="form-label">Phone Number <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-12">
+                      <div class="form-group">
+                        <textarea class="form-control" id="message" placeholder="Please describe your requirement"
+                          cols="3" rows="3" style="resize: none; overflow: hidden" maxlength="200"
+                          name="message"></textarea>
+                        <label class="form-label">Your Message</label>
+                      </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                      <button type="submit" class="btn-grey-rounded contact-btn">
+                        Submit
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--Contact Modal End-->
+  <!--Explore Cursor-->
+  <div class="color-bubble-outer active-reel active" style="top: 436px; left: 588px">
+    <div class="transition-color-bubble"></div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-read-more hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Read More</div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-click hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Click</div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-explore hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Explore</div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-fullscreen hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Expand</div>
+        <div class="icon">
+          <svg width="27" height="26" viewBox="0 0 27 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M8.16667 1H4.16667C3.45942 1 2.78115 1.28095 2.28105 1.78105C1.78095 2.28115 1.5 2.95942 1.5 3.66667V7.66667M25.5 7.66667V3.66667C25.5 2.95942 25.219 2.28115 24.719 1.78105C24.2189 1.28095 23.5406 1 22.8333 1H18.8333M18.8333 25H22.8333C23.5406 25 24.2189 24.719 24.719 24.219C25.219 23.7189 25.5 23.0406 25.5 22.3333V18.3333M1.5 18.3333V22.3333C1.5 23.0406 1.78095 23.7189 2.28105 24.219C2.78115 24.719 3.45942 25 4.16667 25H8.16667"
+              stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-apply hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Apply</div>
+      </div>
+    </div>
+  </div>
+  <!-- JavaScript Libraries -->
+  <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.4.2/gsap.min.js"></script>
+  <script src="
+https://unpkg.com/splitting@1.0.6/dist/splitting.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.3.3/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="lib/easing/easing.min.js"></script>
+  <script src="lib/waypoints/waypoints.min.js"></script>
+  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+  <script src="lib/parallax/parallax.min.js"></script>
+  <!--Menu Animation-->
+  <script src="js/menu-animate.js"></script>
+  <!--Stacking Card-->
+  <script src="js/stack-cards-updated.js"></script>
+  <!--Scroll Animation-->
+  <script src="js/splitting.js" defer></script>
+  <script src="js/cursor.js"></script>
+  <!-- Main Js -->
+  <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
+  <!-- <script>
+      window.$zoho = window.$zoho || {};
+      $zoho.salesiq = $zoho.salesiq || {
+        ready: function () {
+          $zoho.salesiq.visitor.question("Hi");
+        },
+      };
+    </script>
+    <script
+      id="zsiqscript"
+      src="https://salesiq.zohopublic.in/widget?wc=siq17c746d32bb63794d63318a97f08ec7af40ef447b6e34a5a8a3c5d7f5c9d2104"
+      defer
+    ></script> -->
+  <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script>
+    // Initialize Lenis
+    const lenis = new Lenis();
+
+    // Use requestAnimationFrame to continuously update the scroll
+    function raf(time) {
+      lenis.raf(time);
+      requestAnimationFrame(raf);
+    }
+
+    requestAnimationFrame(raf);
+  </script>
+</body>
+
+</html>

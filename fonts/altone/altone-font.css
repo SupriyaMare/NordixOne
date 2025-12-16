@@ -1,0 +1,162 @@
+@font-face {
+    font-family: 'Altone ExtLt';
+    src: url('Altone-ExtraLight.woff2') format('woff2'),
+        url('Altone-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone ExtBd';
+    src: url('Altone-ExtraBold.woff2') format('woff2'),
+        url('Altone-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone ExtLt Obl';
+    src: url('Altone-ExtraLightOblique.woff2') format('woff2'),
+        url('Altone-ExtraLightOblique.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone';
+    src: url('Altone-Bold.woff2') format('woff2'),
+        url('Altone-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone ExtBd Oblique';
+    src: url('Altone-ExtraBoldOblique.woff2') format('woff2'),
+        url('Altone-ExtraBoldOblique.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone';
+    src: url('Altone-BoldOblique.woff2') format('woff2'),
+        url('Altone-BoldOblique.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone Heavy Obl';
+    src: url('Altone-HeavyOblique.woff2') format('woff2'),
+        url('Altone-HeavyOblique.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone';
+    src: url('Altone-Light.woff2') format('woff2'),
+        url('Altone-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone';
+    src: url('Altone-Heavy.woff2') format('woff2'),
+        url('Altone-Heavy.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone Med Obl';
+    src: url('Altone-MediumOblique.woff2') format('woff2'),
+        url('Altone-MediumOblique.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone Light Obl';
+    src: url('Altone-LightOblique.woff2') format('woff2'),
+        url('Altone-LightOblique.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone Med';
+    src: url('Altone-Medium.woff2') format('woff2'),
+        url('Altone-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone';
+    src: url('Altone-RegularOblique.woff2') format('woff2'),
+        url('Altone-RegularOblique.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone SemBd';
+    src: url('Altone-SemiBold.woff2') format('woff2'),
+        url('Altone-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone';
+    src: url('Altone-Regular.woff2') format('woff2'),
+        url('Altone-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone SemBd Obl';
+    src: url('Altone-SemiBoldOblique.woff2') format('woff2'),
+        url('Altone-SemiBoldOblique.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone';
+    src: url('Altone-Thin.woff2') format('woff2'),
+        url('Altone-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Altone Thin Obl';
+    src: url('Altone-ThinOblique.woff2') format('woff2'),
+        url('Altone-ThinOblique.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+

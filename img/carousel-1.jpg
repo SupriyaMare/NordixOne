@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Thiran Technology</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="" name="keywords" />
+  <meta content="" name="description" />
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon_package/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon_package/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon_package/favicon-16x16.png" />
+  <link rel="manifest" href="/img/favicon_package/site.webmanifest" />
+  <link rel="mask-icon" href="/img/favicon_package/safari-pinned-tab.svg" color="#ffffff" />
+  <link rel="shortcut icon" href="/img/favicon_package/favicon.ico" />
+  <meta name="msapplication-TileColor" content="#ffffff" />
+  <meta name="msapplication-config" content="/img/favicon_package/browserconfig.xml" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Google Web Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="fonts/altone/altone-font.css" />
+
+  <!-- Icon Font Stylesheet -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Libraries Stylesheet -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="lib/owlcarousel/assets/owl.theme.default.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.12/jquery.bxslider.min.css" />
+  <!-- Customized Bootstrap Stylesheet -->
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+  <!--Style Guide Css-->
+  <link href="css/style-guide.css" rel="stylesheet" />
+
+  <!--Common Css-->
+  <link href="css/common.css" rel="stylesheet" />
+
+  <link rel="stylesheet" media="all" href="css/menu-animate.css" />
+
+  <link rel="stylesheet" href="css/stack-card.css" />
+
+  <link rel="stylesheet" href="css/cursor.css" />
+
+  <!-- Main Stylesheet -->
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Spinner Start -->
+  <div id="spinner"
+    class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+    <div class="spinner-grow text-primary" role="status"></div>
+  </div>
+  <!-- Spinner End -->
+
+  <!-- Navbar Start -->
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    <nav id="main-navigation">
+      <div class="inner-nav">
+        <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+          <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114781/thiran-logo_dh0f5k.svg" alt="Thiran"
+            class="header-logo" />
+        </a>
+        <div class="right-nav">
+          <div class="btn open-menu-link btn-text-switch desktop">
+            <div class="bg-layer"></div>
+            <span class="hidden-span">Menu
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114782/toggle-icon_kxpzg1.svg"
+                alt="toggle-icon" class="ms-1 toggle-icon" /></span>
+            <span class="btn-text-1">Menu
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114782/toggle-icon_kxpzg1.svg"
+                alt="toggle-icon" class="ms-1 toggle-icon" /></span>
+            <span class="btn-text-2">Close</span>
+          </div>
+          <div class="hamburger-menu open-menu-link mobile">
+            <div class="inner-hamburger">
+              <div class="line line-1"></div>
+              <div class="line line-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div id="main-navi-popup" style="display: none">
+      <div class="inner-wrap">
+        <div class="bg-layer navi-bg-layer-full-width bg-layer-navi-bg"></div>
+        <a class="page-preview page-preview-2 show-explore-bubble" data-id="2" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="">
+                <h6>SERVICES</h6>
+              </div>
+            </div>
+            <div>
+              <div class="sub-links">
+                <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='product-eam.html'">
+                  <span>EAM</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+                <h6 style="cursor: pointer;" onclick="window.location.href='product-app.html'"><span>DIGITAL
+                    SERVICES</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow"></h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119905/menu-services-img-resized_zcrbjf.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <a class="page-preview page-preview-3 show-explore-bubble" data-id="3" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <!-- <div class="max-width">
+              <div class="max-width-inner-padding">
+                *** this line is commented out <h6 class="mb-0">SUCCESS</h6> ***
+                *** this line is commented out <h6 class="mb-0">STORIES</h6> ***
+                <h6 class="mb-0">PRODUCTS</h6>
+              </div>
+            </div> -->
+            <div class="max-width">
+              <div class="">
+                <h6>PRODUCTS</h6>
+              </div>
+            </div>
+            <div>
+              <div class="sub-links">
+                <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='T-EAM.html'">
+                  <span>T-EAM</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width pt-2">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119901/menu-products-img_nwiymy.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <a class="page-preview page-preview-4 show-explore-bubble" data-id="4" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="max-width-inner-padding">
+                <h6>CAREERS</h6>
+              </div>
+              <div>
+                <div class="sub-links">
+                  <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='careers.html'">
+                    <span>VIEW</span> <img
+                      src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                      alt="arrow">
+                  </h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119903/menu-careers-img_qfg1ob.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <!-- <a class="page-preview page-preview-5 show-explore-bubble" data-id="5" href="blog.html" title="BLOGS">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="max-width-inner-padding">
+                <h6>BLOGS</h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image" style="background-image: url('img/menu/menu-bg4.png')" role="img"
+                      aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a> -->
+        <a class="page-preview page-preview-6 show-explore-bubble" data-id="6" style="cursor: default;">
+          <div class="panel-hero-text panel-next-up-text services text-double-width">
+            <div class="max-width">
+              <div class="max-width-inner-padding">
+                <h6>ABOUT US</h6>
+              </div>
+              <div class="sub-links">
+                <h6 style="align-content: center; cursor: pointer;" onclick="window.location.href='about.html'">
+                  <span>VIEW</span> <img
+                    src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119892/arrow_outward_cg0vbl.png"
+                    alt="arrow">
+                </h6>
+              </div>
+            </div>
+          </div>
+          <div class="panel-image-grid panel-image-grid-66-33 no-text max-width">
+            <div class="flex-wrap">
+              <div class="left-image image-container image-size-1-1">
+                <div class="pax-image-wrap image-wrap-outer abs-wrap">
+                  <div class="image-wrap abs-wrap">
+                    <div class="bg-layer pax-image"
+                      style="background-image: url('https://res.cloudinary.com/do8nwnhlc/image/upload/v1754119893/menu-about-img_rkmhae.jpg')"
+                      role="img" aria-label="concept development sketch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Navbar End -->
+
+  <section class="main home-layout overflow-hidden">
+    <div class="container-fluid p-0">
+      <div id="header-carousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img class="w-100 full-banner" src="img/home/home-banner.jpg" alt="Home Banner" />
+            <!-- <video class="w-100 full-banner"
+              src="https://res.cloudinary.com/do8nwnhlc/video/upload/v1753956181/bg-video-720p_vx9stn.mp4" autoplay
+              muted loop playsinline style="object-fit: cover; width: 100vw;" alt="Home Banner"></video> -->
+            <!-- <div class="video-overlay"
+              style="position: absolute; inset: 0; background: rgba(10,22,36,0.92); pointer-events: none; z-index: 1;">
+            </div> -->
+            <div class="carousel-caption">
+              <div class="container-fluid
+              ">
+                <div class="row justify-content-center">
+                  <div class="col-lg-7 pt-lg-5">
+
+                    <div class="owl-carousel owl-theme homebanner-slider">
+                      <div class="item" style="margin-top: 90px;">
+                        <!-- <div class="display-large text-white reveal-text" style="margin: 0; padding: 0;" >
+                          MaximoWorld 2025 <br/> is where
+                        </div>  -->
+                        <div class="display-large text-white new-reveal-text"
+                          style="margin: 0; padding: 0; font-size: 4rem; text-transform: uppercase;">
+                          <!-- <span style="color: #13AFE3;">MaximoWorld 2025</span> is where -->
+                          Delivering Intelligence. Driving Innovation.
+                        </div>
+                        <div class="display-large text-white slideInDown" data-aos="zoom-in" data-aos-delay="300"
+                          style="text-transform: uppercase; color: white;">
+                          <div class="ms-slider primary-text">
+                            <ul class="ms-slider__words">
+                              <li class="ms-slider__word">with strategic Maximo and MAS 9.x transformation services</li>
+                              <li class="ms-slider__word">Through award-winning mobility for Maximo users</li>
+                              <li class="ms-slider__word">By building AI-led digital platforms</li>
+                              <li class="ms-slider__word">with strategic Maximo and MAS 9.x transformation services</li>
+                            </ul>
+                          </div>
+                        </div>
+                        <!-- <p data-aos="zoom-in" data-aos-delay="300" class="secondary-heading-font">
+                          From legacy support to next-gen Maximo mobility — THIRAN delivers where it matters most.
+                        </p> -->
+                        <!-- <p data-aos="zoom-in" data-aos-delay="300" class="secondary-heading-font"
+                          style="font-size: 18px; font-weight: 400; ">
+                          <span style="color: #13AFE3; font-weight: 500;">BOOTH #213</span> is where it happens or in a
+                          quick 15-minute slot tailored to you
+                        </p> -->
+                        <a href="#" class="btn-grey-rounded getstarted-btn show-click-bubble contactusModal"
+                          data-aos="zoom-in" data-aos-delay="300">Get Started</a>
+                        <!-- <a href="" class="btn-grey-rounded getstarted-btn"
+                          data-aos="zoom-in" data-aos-delay="300">Get Started</a> -->
+                        <!-- <div class="three-dots">
+                          <span class="dot"></span>
+                          <span class="dot"></span>
+                          <span class="dot"></span>
+                        </div> -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-md-flex justify-content-md-between px-5 mt-3 mb-4">
+                  <p class="mb-0 label-overline" data-aos="zoom-in" data-aos-delay="300"
+                    style="color: #13AFE3 !important; font-weight: 500;">
+                    CUSTOMERS WHO TRUST US
+                  </p>
+                  <div class="scroll-down">
+                    <!-- <p class="mb-0 text-white label-overline d-flex align-items-center" data-aos="zoom-in"
+                      data-aos-delay="600">
+                      SCROLL DOWN
+                      <span class="mouse">
+                        <span class="move"></span>
+                      </span>
+                    </p> -->
+                  </div>
+                </div>
+                <div id="client-logos" class="owl-carousel owl-theme homeclient-slider mt-4">
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114819/Logo1_kapfos.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114821/Logo2_yijavv.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <!-- <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114824/Logo3_nh8bgn.png" alt="client" class="client-logo" />
+                    </div>
+                  </div> -->
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114826/Logo4_bsjift.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114825/Logo5_toxomn.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114826/Logo6_sja68n.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114825/Logo7_gsmes3.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114826/Logo8_d7vij2.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114827/Logo9_ttldmv.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114819/Logo10_iv7ooh.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114818/Logo11_e2xdbg.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <!-- <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114819/Logo12_rlwv6z.png" alt="client" class="client-logo" />
+                    </div>
+                  </div> -->
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114820/Logo13_b67421.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114820/Logo14_nt8cdk.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114821/Logo15_llgil9.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114820/Logo16_tr3lb4.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <!-- <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114820/Logo17_h7q5b2.png" alt="client" class="client-logo" />
+                    </div>
+                  </div> -->
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114821/Logo18_j3kvrc.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114821/Logo19_iqi9yl.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114821/Logo20_eris1w.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114822/Logo21_jje96c.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <!-- <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114822/Logo22_tlencg.png" alt="client" class="client-logo" />
+                    </div>
+                  </div> -->
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114823/Logo23_bd8xap.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <!-- <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114822/Logo24_jebzf5.png" alt="client" class="client-logo" />
+                    </div>
+                  </div> -->
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114822/Logo25_lcqqm1.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114822/Logo26_krkqve.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114822/Logo27_xjxfmj.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114824/Logo28_pf62ep.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114824/Logo29_covfmv.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114824/Logo30_z0evah.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114825/Logo31_sjbzz1.png"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                  <div class="item">
+                    <div class="centered">
+                      <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114826/taqa-logo_iqr7jw.svg"
+                        alt="client" class="client-logo" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Carousel End -->
+
+    <!--Masterful Section Start-->
+    <section class="masterful-sec d-flex align-items-center justify-content-center text-center overlay-section">
+      <div>
+        <h3 class="sec-heading index-head-1" style="margin-bottom: 40px">
+          Masterful Artistry in
+        </h3>
+        <h3 class="sec-heading sd-text-heading index-head-2 techstack-slider-container" style="margin-bottom: 40px;">
+          <div class="sub-text techstack-slider-div d-none d-md-block" style="text-align: right;">
+            <ul class="bxslider vtext-slider"
+              style="list-style: none; padding: 0; margin: 0; font-family: 'Poppins',sans-serif; text-transform: none;">
+              <li>(TensorFlow)</li>
+              <li>(MLflow)</li>
+              <li>(LangChain)</li>
+              <li>(Hugging Face)</li>
+              <li>(Open CV)</li>
+            </ul>
+          </div>
+          <span class="sd-text">AI Powered Products</span>
+        </h3>
+        <h3 class="sec-heading index-head-3 mt-4 ps-md-5">
+          <span class="primary-text index-head-3">& Orchestrated EAM Brilliance</span>
+          <sub class="ms-2 sub-text index-head-3">Since 2017</sub>
+        </h3>
+      </div>
+    </section>
+
+    <!--What We Do Section Start-->
+    <section class="whatwedo-sec folder-bg-blue relative-section overlay-section mainpage">
+      <h6 class="top-heading-small reveal-text">WHAT WE CAN DO FOR YOU</h6>
+      <h3 class="sec-heading-small reveal-text primary-heading-font">
+        Driven by Passion. Fueled by Excellence. Engineered to Deliver.
+      </h3>
+      <div class="row card-container landing-page-cards">
+        <div class="row justify-content-end">
+
+          <div class="col-md-5 card-col" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="800">
+            <div class="card cur-point card1 show-explore-bubble">
+              <div class="card-body">
+                <h4 class="card-heading">Enterprise Asset Managment</h4>
+                <p class="card-content">
+                  Unlock power of IBM MAS, from seamless migrations to end-to-end MAS deployments & tailored
+                  integrations.
+                </p>
+                <p class="card-content">
+                  <!-- From seamless migrations to end-to-end MAS deployments -->
+                </p>
+              </div>
+              <div class="card-footer d-sm-none d-md-block">
+                <p class="card-count">01</p>
+              </div>
+              <img src="img/bulb1.svg" alt="bulb" class="bulb-img" />
+            </div>
+          </div>
+          <div class="col-md-5 card-col" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="800">
+            <div class="card cur-point card2 text-end card2 show-explore-bubble">
+              <div class="card-body">
+                <h4 class="card-heading">T-EAM Mobile Product</h4>
+                <p class="card-content">
+                  T-EAM enables mobility in MAS, with an AI-powered app built for speed, accuracy, and real-time
+                  execution
+                  — even offline.
+                </p>
+                <p class="card-content">
+                  <!-- T-EAM puts MAS on the move. Empower your workforce with a mobile-first, -->
+                  <!-- T-EAM puts MAS on the move. Empower your workforce with a mobile-first, AI-powered app built for speed,
+                accuracy, and real-time execution — online or off. -->
+                </p>
+              </div>
+              <div class="card-footer d-sm-none d-md-block">
+                <p class="card-count">02</p>
+              </div>
+              <img src="img/bulb2.svg" alt="bulb" class="bulb-img" />
+            </div>
+          </div>
+        </div>
+        <div class="row justify-content-end">
+          <div class="col-md-5 card-col order-4 order-md-3" data-aos="zoom-in" data-aos-delay="100"
+            data-aos-duration="800">
+            <div class="card cur-point card3 show-explore-bubble">
+              <div class="card-body">
+                <h4 class="card-heading">One click away to Start!</h4>
+              </div>
+              <div class="card-footer d-sm-none d-md-block">
+                <p class="card-count">04</p>
+              </div>
+              <img src="img/bulb3.svg" alt="bulb" class="bulb-img" />
+            </div>
+          </div>
+          <div class="col-md-5 card-col order-3 order-md-4" data-aos="zoom-in" data-aos-delay="100"
+            data-aos-duration="800">
+            <div class="card cur-point text-end card4 show-explore-bubble">
+              <div class="card-body">
+                <h4 class="card-heading">AI-Enabled Product Engineering</h4>
+                <p class="card-content">
+                  We craft intelligent digital products
+                </p>
+                <p class="card-content">
+                  by blending AI innovation with product engineering — from concept to code.
+                  <!-- We design intelligent digital products that think, learn, and evolve. -->
+                </p>
+                <!-- <p class="card-content">
+                From concept to code, we fuse product engineering with AI innovation to build what’s next.
+              </p> -->
+              </div>
+              <div class="card-footer">
+                <p class="card-count">03</p>
+              </div>
+              <img src="img/bulb4.svg" alt="bulb" class="bulb-img" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Customer Section Start-->
+    <!-- <section class="customer-sec folder-bg-grey overlay-section">
+        <div class="customer-container">
+          <h6 class="top-heading-small reveal-text">Client Chronicles</h6>
+          <h3 class="sec-heading-small reveal-text mb-0">Customers Who</h3>
+          <h3 class="sec-heading-small reveal-text primary-text">Trust Us</h3>
+        </div>
+        <div
+          class="owl-active-slider owl-carousel owl-theme testimonial-slider"
+        >
+          <div class="item card testimonial-card h-100 bg-darkblue">
+            <div class="card-body">
+              <img
+                src="img/clients/logo2.png"
+                alt="client"
+                class="client-logo"
+              />
+              <br />
+              <p class="quotes">
+                “Client testimonial We are Authorized Reseller of Maximo
+                Licenses. We are happy to transfer our partnership benefits with
+                “
+              </p>
+            </div>
+          </div>
+          <div class="item card testimonial-card h-100 bg-lightblue">
+            <div class="card-body">
+              <img
+                src="img/clients/logo11.png"
+                alt="client"
+                class="client-logo"
+              />
+              <br />
+              <p class="quotes">
+                “Client testimonial We are Authorized Reseller of Maximo
+                Licenses. We are happy to transfer our partnership benefits with
+                “
+              </p>
+            </div>
+          </div>
+          <div class="item card testimonial-card h-100 bg-hanblue">
+            <div class="card-body">
+              <img
+                src="img/clients/Logo13.png"
+                alt="client"
+                class="client-logo"
+              />
+              <br />
+              <p class="quotes">
+                “Client testimonial We are Authorized Reseller of Maximo
+                Licenses. We are happy to transfer our partnership benefits with
+                “
+              </p>
+            </div>
+          </div>
+          <div class="item card testimonial-card h-100 bg-darkblue">
+            <div class="card-body">
+              <img
+                src="img/clients/Logo19.png"
+                alt="client"
+                class="client-logo"
+              />
+              <br />
+              <p class="quotes">
+                “Client testimonial We are Authorized Reseller of Maximo
+                Licenses. We are happy to transfer our partnership benefits with
+                “
+              </p>
+            </div>
+          </div>
+          <div class="item card testimonial-card h-100 bg-lightblue">
+            <div class="card-body">
+              <img
+                src="img/clients/logo3.png"
+                alt="client"
+                class="client-logo"
+              />
+              <br />
+              <p class="quotes">
+                “Client testimonial We are Authorized Reseller of Maximo
+                Licenses. We are happy to transfer our partnership benefits with
+                “
+              </p>
+            </div>
+          </div>
+          <div class="item card testimonial-card h-100 bg-hanblue">
+            <div class="card-body">
+              <img
+                src="img/clients/client1.svg"
+                alt="client"
+                class="client-logo"
+              />
+              <br />
+              <p class="quotes">
+                “Client testimonial We are Authorized Reseller of Maximo
+                Licenses. We are happy to transfer our partnership benefits with
+                “
+              </p>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+    <!--Our Projects Start-->
+    <!-- <section class="projects-sec folder-bg-white overlay-section">
+      <div class="text-center py-5">
+        <h6 class="text-uppercase text-muted small fw-semibold mb-3">
+          Success Stories
+        </h6>
+
+        <h2 class="mb-0 primary-heading-font">
+          OUR <span class="text-info">PROJECTS</span> TELLS OUR STORY
+        </h2>
+
+        <h2 class="fw-bold mb-4 lh-sm primary-heading-font">
+          AND A FEW MORE WORDS
+        </h2>
+
+        <a href="success-stories.html" class="btn btn-dark rounded-pill px-4 py-2">
+          View More
+        </a>
+      </div>
+      <div class="container max-width-adaptive-md margin-bottom-lg">
+        <ul class="stack-cards js-stack-cards">
+          <a href="success-stories-inner.html">
+            <li data-theme="default"
+              class="show-read-more-bubble stack-cards__item bg radius-lg shadow-md js-stack-cards__item">
+              <div class="grid">
+                <div class="col-6 flex items-center height-100% content-col">
+                  <div class="text-component padding-md">
+                    <h1 class="stack-cards-name">ALMAVIVA</h1>
+                    <h2 class="stack-cards-title">
+                      Maximo Enhancement <br />
+                      & Support
+                    </h2>
+                    <p class="btn stack-cards-btn">Maximo implementation</p>
+                    <p class="stack-cards-content">
+                      DP World is a Global Logistics provider with operation
+                      in over 69 Countries and across every continent. They
+                      are a leading provider of smart logistics solutions,
+                      enabling the flow of trade across the globe.
+                    </p>
+                    <p class="stack-cards-content">
+                      DP World is a Global Logistics provider with operation
+                      in over 69 Countries and across every continent. They
+                      are a leading provider of smart logistics solutions,
+                      enabling the flow of trade across the globe.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="col-6 height-100% img-col">
+                  <img id="pimg" class="block width-100% padding-md" src="img/projects/p1.png" alt="Projects" />
+                </div>
+              </div>
+            </li>
+          </a>
+
+          <a href="success-stories-inner.html">
+            <li data-theme="default"
+              class="show-read-more-bubble stack-cards__item bg radius-lg shadow-md js-stack-cards__item">
+              <div class="grid">
+                <div class="col-6 flex items-center height-100% content-col">
+                  <div class="text-component padding-md">
+                    <h1 class="stack-cards-name">ALMAVIVA</h1>
+                    <h2 class="stack-cards-title">
+                      Maximo Enhancement <br />
+                      & Support
+                    </h2>
+                    <p class="btn stack-cards-btn">Maximo implementation</p>
+                    <p class="stack-cards-content">
+                      DP World is a Global Logistics provider with operation
+                      in over 69 Countries and across every continent. They
+                      are a leading provider of smart logistics solutions,
+                      enabling the flow of trade across the globe.
+                    </p>
+                    <p class="stack-cards-content">
+                      DP World is a Global Logistics provider with operation
+                      in over 69 Countries and across every continent. They
+                      are a leading provider of smart logistics solutions,
+                      enabling the flow of trade across the globe.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="col-6 height-100% img-col">
+                  <img id="pimg" class="block width-100% padding-md" src="img/projects/p2.png" alt="Projects" />
+                </div>
+              </div>
+            </li>
+          </a>
+
+          <a href="success-stories-inner.html">
+            <li data-theme="default"
+              class="show-read-more-bubble stack-cards__item bg radius-lg shadow-md js-stack-cards__item">
+              <div class="grid">
+                <div class="col-6 flex items-center height-100% content-col">
+                  <div class="text-component padding-md">
+                    <h1 class="stack-cards-name">ALMAVIVA</h1>
+                    <h2 class="stack-cards-title">
+                      Maximo Enhancement <br />
+                      & Support
+                    </h2>
+                    <p class="btn stack-cards-btn">Maximo implementation</p>
+                    <p class="stack-cards-content">
+                      DP World is a Global Logistics provider with operation
+                      in over 69 Countries and across every continent. They
+                      are a leading provider of smart logistics solutions,
+                      enabling the flow of trade across the globe.
+                    </p>
+                    <p class="stack-cards-content">
+                      DP World is a Global Logistics provider with operation
+                      in over 69 Countries and across every continent. They
+                      are a leading provider of smart logistics solutions,
+                      enabling the flow of trade across the globe.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="col-6 height-100% img-col">
+                  <img id="pimg" class="block width-100% padding-md" src="img/projects/p3.png" alt="Projects" />
+                </div>
+              </div>
+            </li>
+          </a>
+
+          <a href="success-stories-inner.html">
+            <li data-theme="default"
+              class="show-read-more-bubble stack-cards__item bg radius-lg shadow-md js-stack-cards__item">
+              <div class="grid">
+                <div class="col-6 flex items-center height-100% content-col">
+                  <div class="text-component padding-md">
+                    <h1 class="stack-cards-name">ALMAVIVA</h1>
+                    <h2 class="stack-cards-title">
+                      Maximo Enhancement <br />
+                      & Support
+                    </h2>
+                    <p class="btn stack-cards-btn">Maximo implementation</p>
+                    <p class="stack-cards-content">
+                      DP World is a Global Logistics provider with operation
+                      in over 69 Countries and across every continent. They
+                      are a leading provider of smart logistics solutions,
+                      enabling the flow of trade across the globe.
+                    </p>
+                    <p class="stack-cards-content">
+                      DP World is a Global Logistics provider with operation
+                      in over 69 Countries and across every continent. They
+                      are a leading provider of smart logistics solutions,
+                      enabling the flow of trade across the globe.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="col-6 height-100% img-col">
+                  <img id="pimg" class="block width-100% padding-md" src="img/projects/p4.png" alt="Projects" />
+                </div>
+              </div>
+            </li>
+          </a>
+        </ul>
+      </div>
+    </section> -->
+
+    <!--Blog Section Start-->
+    <!-- <section class="blog-sec overlay-section" style="background-color: #AFD6E8;">
+      <div class="blog-container">
+        <div class="row align-items-end blog-section">
+          <div class="col-7">
+            <h6 class="top-heading-small reveal-text">BLOGS</h6>
+            <h3 class="sec-heading-small reveal-text">LATEST INSIGHTS</h3>
+          </div>
+          <div class="col-5 text-end">
+            <a href="blog.html" class="btn-secondary-blue-rounded view-more-btn show-explore-bubble">View More</a>
+          </div>
+        </div>
+        <div class="row blog-list">
+          <div class="col-md-4 blog-col" data-aos="zoom-in" data-aos-delay="100">
+            <a href="blog-inner.html">
+              <div class="card">
+                <img src="img/blog/blog-maximo-1.png" alt="blog" class="card-img img-fluid" />
+                <div class="card-body">
+                  <div class="row">
+                    <div class="col-md-8">
+                      <p class="category-name d-flex align-items-center">
+                        <img src="img/icons/apps.png" class="icon" alt="icon" />
+                        <span>IBM Maximo Application</span>
+                      </p>
+                    </div>
+                    <div class="col-md-4">
+                      <p class="posted-date">
+                        <img src="img/icons/calendar.png" class="icon" alt="icon" />
+                        13 July 2024
+                      </p>
+                    </div>
+                  </div>
+                  <p class="short-content">
+                    Maximo Application Suite is a collection of applications
+                    designed and...
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-4 blog-col" data-aos="zoom-in" data-aos-delay="300">
+            <a href="blog-inner2.html">
+              <div class="card">
+                <img src="img/blog/blog-Mobile-1.png" alt="blog" class="card-img img-fluid" />
+                <div class="card-body">
+                  <div class="row">
+                    <div class="col-md-8">
+                      <p class="category-name d-flex align-items-center">
+                        <img src="img/icons/apps.png" class="icon" alt="icon" />
+                        <span>Mobile Application</span>
+                      </p>
+                    </div>
+                    <div class="col-md-4">
+                      <p class="posted-date">
+                        <img src="img/icons/calendar.png" class="icon" alt="icon" />
+                        28 May 2024
+                      </p>
+                    </div>
+                  </div>
+                  <p class="short-content">
+                    Mobile application for Maximo operations is the gateway to
+                    IoT and...
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-4 blog-col" data-aos="zoom-in" data-aos-delay="500">
+            <a href="blog-inner.html">
+              <div class="card">
+                <img src="img/blog/blog-maximo-1.png" alt="blog" class="card-img img-fluid" />
+                <div class="card-body">
+                  <div class="row">
+                    <div class="col-md-8">
+                      <p class="category-name d-flex align-items-center">
+                        <img src="img/icons/apps.png" class="icon" alt="icon" />
+                        <span>IBM Maximo Application</span>
+                      </p>
+                    </div>
+                    <div class="col-md-4">
+                      <p class="posted-date">
+                        <img src="img/icons/calendar.png" class="icon" alt="icon" />
+                        13 July 2024
+                      </p>
+                    </div>
+                  </div>
+                  <p class="short-content">
+                    Maximo Application Suite is a collection of applications
+                    designed and...
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section> -->
+    <!--Blog Section End-->
+
+    <!--Career Section Start-->
+    <section class="career-sec folder-bg-white overlay-section">
+      <div class="position-relative career-container">
+        <div class="card">
+          <div class="row">
+            <div class="col-md-8">
+              <h3 class="small-heading">LIFE AT THIRAN</h3>
+              <h4 class="card-heading" style="text-transform: uppercase;">Build your career <br />with us</h4>
+              <a href="careers.html" class="btn-secondary-blue-rounded view-more-btn">Get Started</a>
+            </div>
+            <div class="col-md-4">
+              <img class="block w-100 career-bg"
+                src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114904/build-career_u2grwz.png"
+                alt="Career" />
+            </div>
+          </div>
+        </div>
+        <div class="layer1"></div>
+        <div class="layer2"></div>
+      </div>
+    </section>
+  </section>
+  <section class="career-sec folder-bg-white overlay-section section-color-change" style="width: 100%;">
+    <div class="question-section text-center" data-aos="zoom-in" data-aos-delay="0" style="text-transform: uppercase;">
+      <h4 class="sec-heading reveal-text">Got a question?</h4>
+      <h4 class="sec-heading hvr-text sub-head">
+        <span class="primary-text contactUsBSModal" data-bs-toggle="modal" data-bs-target="#contactUsBSModal"
+          style="display: flex; align-items: center; justify-content: center;">Talk to us
+          <img src="img/talk2us.png" alt="talk2us" class="ms-2 icon contactusModal" /></span>
+      </h4>
+      <a href="mailto:hello@thirantech.com" class="mailto" style="text-transform: none;">hello@thirantech.com
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer Start -->
+  <div class="footer overlay-section footer-overlay-section">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 footer-col">
+          <a href="index.html"><img
+              src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114779/thiran-footer-logo_ox1hll.svg"
+              alt="Thiran" class="footer-logo" /></a>
+          <div class="mt-4 mt-md-5">
+            <p class="footer-note secondary-heading-font">
+              We help TRANSFORM organization's operations through Enterprise
+              Applications
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-8 col-md-6 footer-col footer-col-right">
+          <div class="footer-grid d-grid gap-0" style="
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+              ">
+            <div class="footer-title-headings">
+              <div>
+                <p class="footer-title primary-heading-font-footer">COMPANY</p>
+                <ul class="footer-list">
+                  <li><a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="about.html">About</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="careers.html">Careers</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="see-more.html">Culture</a>
+                  </li>
+                  <li>
+                    <span class="btn btn-link contactusModal secondary-heading-font" style="font-size: 1rem;">Contact
+                      Us</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p class="footer-title primary-heading-font-footer">SERVICES</p>
+                <ul class="footer-list">
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="product-eam.html">EAM</a>
+                  </li>
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;"
+                      href="product-app.html">Digital Services</a>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p class="footer-title primary-heading-font-footer">PRODUCTS</p>
+                <ul class="footer-list">
+                  <li>
+                    <a class="btn btn-link secondary-heading-font" style="font-size: 1rem;" href="T-EAM.html">T-EAM</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- <div>
+                <p class="footer-title">RESOURCES</p>
+                <ul class="footer-list">
+                  <li>Success Stories</li>
+                  <li>Blogs</li>
+                </ul>
+              </div> -->
+          </div>
+        </div>
+      </div>
+      <div class="row change">
+        <div class="col-lg-4 col-md-6 footer-col">
+          <p class="footer-title primary-heading-font-footer">FOLLOW OUR WORK</p>
+          <div class="d-flex mt-md-5 my-4 my-md-0 social-links">
+            <!-- <div class="btn btn me-1" style="cursor: auto">
+              <img src="img/icons/arrow_back.svg" alt="X Icon" style="width: 16px; height: 16px" />
+            </div> -->
+            <a class="btn btn me-1" href="https://x.com/HelloThiran">
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114866/X-icon-new_uwa1ph.svg"
+                alt="X Icon" style="width: 24px; height: 24px" />
+            </a>
+            <a class="btn btn- me-1" href="https://in.linkedin.com/company/thiran-technologies">
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114861/linkedin-new_mxnp5v.svg"
+                alt="LinkedIn Icon" style="width: 24px; height: 24px" />
+            </a>
+            <a class="btn btn me-1" href="https://www.instagram.com/thirantech?igsh=MTJmamZpMGoxbDcwdg==">
+              <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114861/insta-new_ldhfdp.svg"
+                alt="Instagram Icon" style="width: 24px; height: 24px" />
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-8 col-md-6 footer-col footer-col-right">
+          <p class="footer-title primary-heading-font-footer">OUR LOCATIONS</p>
+
+          <div class="footer-grid d-grid gap-0" style="
+                grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+              ">
+            <div class="our-location">
+              <div>
+                <p class="footer-location secondary-heading-font">
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114862/location-pin_bb4lci.svg" />
+                  INDIA
+                </p>
+                <div class="mt-2">
+                  <span class="block mb-2 secondary-heading-footer-font">Chennai</span>
+                  <span class="block secondary-heading-footer-font">+91 86 1028 9611 <br />+91 44 4857 0729</span>
+                </div>
+              </div>
+              <div>
+                <p class="footer-location secondary-heading-font">
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114862/location-pin_bb4lci.svg" />
+                  UAE
+                </p>
+                <div class="mt-2">
+                  <span class="block mb-2 secondary-heading-footer-font">Dubai</span>
+                  <span class="block secondary-heading-footer-font">+971 58 216 3851 <br />+971 52 535 4831</span>
+                </div>
+              </div>
+              <div>
+                <p class="footer-location secondary-heading-font">
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114862/location-pin_bb4lci.svg" />
+                  SAUDI ARABIA
+                </p>
+                <div class="mt-2">
+                  <span class="block mb-2 secondary-heading-footer-font">Riyadh</span>
+                  <span class="block secondary-heading-footer-font">+966 56 113 0574</span>
+                </div>
+              </div>
+              <div>
+                <p class="footer-location secondary-heading-font">
+                  <img src="https://res.cloudinary.com/do8nwnhlc/image/upload/v1754114862/location-pin_bb4lci.svg" />
+                  USA
+                </p>
+                <div class="mt-2">
+                  <span class="block mb-2 secondary-heading-footer-font">Delaware</span>
+                  <span class="block secondary-heading-footer-font">+1 313 367 7575</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  <!-- Footer end -->
+
+  <!-- Back to Top -->
+  <!-- <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a> -->
+  <!--Contact Modal Start-->
+  <div class="modal fade" id="contactUsBSModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content border-0">
+        <div class="modal-header border-0 d-flex justify-content-end p-0 bg-transparent">
+          <div>
+            <button type="button" class="btn btn-secondary-blue-rounded close-btn" data-bs-dismiss="modal"
+              aria-label="Close">Close
+              <img src="img/icons/cross-circle.png" alt="cross" class="ms-1 close-icon" />
+            </button>
+          </div>
+        </div>
+        <div class="modal-body p-0">
+          <div class="contact-modal-body">
+            <div class="row mx-0 p-0 align-items-stretch">
+              <div class="col-md-5">
+                <div class="contactLeftFirstDiv">
+                  <h1 class="contact-main-heading">GET IN TOUCH</h1>
+                  <h2 class="contact-sub-heading">
+                    LET'S <span class="create-text">CREATE</span> SOMETHING EXTRAORDINARY<br>
+                    TOGETHER
+                  </h2>
+                </div>
+                <div class="contactLeftSecondDiv">
+                  <div class="contact-info-section">
+                    <p class="contact-info-label">Interested in joining our team?</p>
+                    <a href="mailto:humanresources@thirantech.com" class="contact-email primary-text">
+                      humanresources@thirantech.com
+                    </a>
+
+                    <p class="contact-info-label mt-4">For other enquiries</p>
+                    <a href="mailto:hello@thirantech.com" class="contact-email primary-text">
+                      hello@thirantech.com
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-7 contact-right-section">
+                <p class="form-info">Drop us a message and we'll get back to you.
+                </p>
+                <form id="contact-form" class="cta-form contact-form" data-endpoint="contactus">
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <input type="text" class="form-control" id="name" placeholder="Name*" name="name" />
+                        <label class="form-label">Name <span class="required">*</span></label>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <input type="text" class="form-control" id="location" placeholder="Location*" name="location" />
+                        <label class="form-label">Location <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <input type="text" class="form-control" id="company-name" placeholder="Company Name*"
+                          name="companyName" />
+                        <label class="form-label">Company Name <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <input type="text" class="form-control" id="job-title" placeholder="Job Title*"
+                          name="jobTitle" />
+                        <label class="form-label">Job Title <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-12">
+                      <div class="form-group">
+                        <input type="email" class="form-control" id="business-email"
+                          placeholder="Business Email Address*" name="businessEmail" />
+                        <label class="form-label">Business Email Address
+                          <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-12">
+                      <div class="form-group">
+                        <input type="tel" class="form-control" id="phone-number" placeholder="Phone Number*"
+                          name="phoneNumber" />
+                        <label class="form-label">Phone Number <span class="required">*</span></label>
+                      </div>
+                    </div>
+
+                    <div class="col-md-12">
+                      <div class="form-group">
+                        <textarea class="form-control" id="message" placeholder="Please describe your requirement"
+                          cols="3" rows="3" style="resize: none; overflow: hidden" maxlength="200"
+                          name="message"></textarea>
+                        <label class="form-label">Your Message</label>
+                      </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                      <button type="submit" class="btn-grey-rounded contact-btn">
+                        Submit
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--Contact Modal End-->
+
+  <!--Explore Cursor-->
+  <div class="color-bubble-outer active-reel active" style="top: 436px; left: 588px">
+    <div class="transition-color-bubble"></div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-read-more hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Read More</div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-click hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Click</div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-explore hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Explore</div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-fullscreen hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Expand</div>
+        <div class="icon">
+          <svg width="27" height="26" viewBox="0 0 27 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M8.16667 1H4.16667C3.45942 1 2.78115 1.28095 2.28105 1.78105C1.78095 2.28115 1.5 2.95942 1.5 3.66667V7.66667M25.5 7.66667V3.66667C25.5 2.95942 25.219 2.28115 24.719 1.78105C24.2189 1.28095 23.5406 1 22.8333 1H18.8333M18.8333 25H22.8333C23.5406 25 24.2189 24.719 24.719 24.219C25.219 23.7189 25.5 23.0406 25.5 22.3333V18.3333M1.5 18.3333V22.3333C1.5 23.0406 1.78095 23.7189 2.28105 24.219C2.78115 24.719 3.45942 25 4.16667 25H8.16667"
+              stroke="#1C1C1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="color-bubble-on-hover color-bubble-on-hover-apply hide-on-touch">
+      <div class="center-wrap" style="transform: rotate(14.5705deg)">
+        <div class="text">Apply</div>
+      </div>
+    </div>
+  </div>
+  <div id="loading" class="loading" style="display: none">Loading...</div>
+
+  <!-- JavaScript Libraries -->
+  <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.4.2/gsap.min.js"></script>
+  <script src="
+https://unpkg.com/splitting@1.0.6/dist/splitting.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.3.3/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="lib/easing/easing.min.js" defer></script>
+  <script src="lib/waypoints/waypoints.min.js"></script>
+  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+  <script src="lib/parallax/parallax.min.js"></script>
+  <script src="js/menu-animate.js"></script>
+  <script src="js/splitting.js" defer></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/main.js"></script>
+
+  <script src="js/stack-cards-updated.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/client-logos.js"></script>
+  <!-- <script>
+      window.$zoho = window.$zoho || {};
+      $zoho.salesiq = $zoho.salesiq || {
+        ready: function () {
+          $zoho.salesiq.visitor.question("Hi");
+        },
+      };
+    </script>
+    <script
+      id="zsiqscript"
+      src="https://salesiq.zohopublic.in/widget?wc=siq17c746d32bb63794d63318a97f08ec7af40ef447b6e34a5a8a3c5d7f5c9d2104"
+      defer
+    ></script> -->
+  <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script>
+    // Initialize Lenis
+    const lenis = new Lenis();
+    window.lenis = lenis; // Make it globally accessible
+
+    let rafId;
+    // Use requestAnimationFrame to continuously update the scroll
+    function raf(time) {
+      lenis.raf(time);
+      rafId = requestAnimationFrame(raf);
+    }
+
+    rafId = requestAnimationFrame(raf);
+
+    // Add methods to start/stop Lenis
+    window.lenis.start = function () {
+      if (!rafId) {
+        rafId = requestAnimationFrame(raf);
+      }
+    };
+
+    window.lenis.stop = function () {
+      if (rafId) {
+        cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+    };
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+@font-face {
+    font-family: 'Druk Cyr';
+    src: url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298960/DrukCyr-Bold_uji7jd.eot');
+    src: local('Druk Cyr Bold'), local('DrukCyr-Bold'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298960/DrukCyr-Bold_uji7jd.eot?#iefix') format('embedded-opentype'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298960/DrukCyr-Bold_lri8iv.woff2') format('woff2'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298960/DrukCyr-Bold_akz5u8.woff') format('woff'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298961/DrukCyr-Bold_xczrvp.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Druk Cyr';
+    src: url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298964/DrukCyr-Heavy_s8qdnc.eot');
+    src: local('Druk Cyr Heavy'), local('DrukCyr-Heavy'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298964/DrukCyr-Heavy_s8qdnc.eot?#iefix') format('embedded-opentype'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298964/DrukCyr-Heavy_bbebvm.woff2') format('woff2'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298964/DrukCyr-Heavy_c1cuy0.woff') format('woff'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298963/DrukCyr-Heavy_vbscjv.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Druk Cyr';
+    src: url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298965/DrukCyr-HeavyItalic_eh8a4p.eot');
+    src: local('Druk Cyr Heavy Italic'), local('DrukCyr-HeavyItalic'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298965/DrukCyr-HeavyItalic_eh8a4p.eot?#iefix') format('embedded-opentype'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298966/DrukCyr-HeavyItalic_bzlehu.woff2') format('woff2'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298965/DrukCyr-HeavyItalic_alb824.woff') format('woff'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298966/DrukCyr-HeavyItalic_qrag9m.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Druk Cyr';
+    src: url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298969/DrukCyr-MediumItalic_hncetg.eot');
+    src: local('Druk Cyr Medium Italic'), local('DrukCyr-MediumItalic'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298969/DrukCyr-MediumItalic_hncetg.eot?#iefix') format('embedded-opentype'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298969/DrukCyr-MediumItalic_vsrr3z.woff2') format('woff2'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298969/DrukCyr-MediumItalic_wytmf1.woff') format('woff'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298970/DrukCyr-MediumItalic_sgodi8.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Druk Cyr';
+    src: url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298972/DrukCyr-SuperItalic_xo9rtf.eot');
+    src: local('Druk Cyr Super Italic'), local('DrukCyr-SuperItalic'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298972/DrukCyr-SuperItalic_xo9rtf.eot?#iefix') format('embedded-opentype'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298972/DrukCyr-SuperItalic_jmxicb.woff2') format('woff2'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298972/DrukCyr-SuperItalic_rbyiik.woff') format('woff'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298973/DrukCyr-SuperItalic_dt3jfc.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Druk Cyr';
+    src: url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298972/DrukCyr-Super_ki7zuc.eot');
+    src: local('Druk Cyr Super'), local('DrukCyr-Super'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298972/DrukCyr-Super_ki7zuc.eot?#iefix') format('embedded-opentype'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298970/DrukCyr-Super_gax3ir.woff2') format('woff2'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298970/DrukCyr-Super_mjcuwl.woff') format('woff'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298972/DrukCyr-Super_zlh32t.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Druk Cyr';
+    src: url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298969/DrukCyr-Medium_uvkpsi.eot');
+    src: local('Druk Cyr Medium'), local('DrukCyr-Medium'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298969/DrukCyr-Medium_uvkpsi.eot?#iefix') format('embedded-opentype'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298967/DrukCyr-Medium_zz9p9i.woff2') format('woff2'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298967/DrukCyr-Medium_d9llmg.woff') format('woff'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298969/DrukCyr-Medium_bxbxaq.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Druk Cyr';
+    src: url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298961/DrukCyr-BoldItalic_rroee5.eot');
+    src: local('Druk Cyr Bold Italic'), local('DrukCyr-BoldItalic'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298961/DrukCyr-BoldItalic_rroee5.eot?#iefix') format('embedded-opentype'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298962/DrukCyr-BoldItalic_hm6mpm.woff2') format('woff2'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298961/DrukCyr-BoldItalic_usixga.woff') format('woff'),
+        url('https://res.cloudinary.com/do8nwnhlc/raw/upload/v1754298961/DrukCyr-BoldItalic_y2bjzd.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
